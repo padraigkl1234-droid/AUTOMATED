@@ -1,0 +1,33 @@
+{
+  "fingerprint": "6a59b1b1dfd0ac45",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
+  "full_caption": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw\n\n\ud83d\udcf0 Sky Sports\n\n#football #soccer #matchday #realmadrid #fcbayern",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#matchday",
+    "#realmadrid",
+    "#fcbayern"
+  ],
+  "image_path": "out/6a59b1b1dfd0ac45_story.png",
+  "video_path": "out/6a59b1b1dfd0ac45_story.mp4",
+  "story": {
+    "title": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
+    "kind": "result",
+    "tier": 2,
+    "source": "Sky Sports",
+    "url": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+    "published_at": "2026-11-28T21:59:00+00:00",
+    "summary": "",
+    "data": {
+      "headline": "BELLINGHAM SENT OFF AS ALAVES",
+      "subhead": "beat Real Madrid, Kimmich dismissed in Bayern draw",
+      "caption": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw"
+    },
+    "score": 97.0,
+    "fingerprint": "6a59b1b1dfd0ac45"
+  },
+  "queued_at": "2026-11-28T22:42:43.865945+00:00"
+}
