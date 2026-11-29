@@ -1,0 +1,32 @@
+{
+  "fingerprint": "7f59d40eea719caa",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Everton battle back to draw with Liverpool in frantic Merseyside derby",
+  "full_caption": "Everton battle back to draw with Liverpool in frantic Merseyside derby\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #matchday #lfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#matchday",
+    "#lfc"
+  ],
+  "image_path": "out/7f59d40eea719caa_story.png",
+  "video_path": "out/7f59d40eea719caa_story.mp4",
+  "story": {
+    "title": "Everton battle back to draw with Liverpool in frantic Merseyside derby",
+    "kind": "result",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report",
+    "published_at": "2026-11-29T14:08:52+00:00",
+    "summary": "Andoni Iraola had hoped to become the seventh permanent Liverpool manager to savour victory in his first Merseyside derby but, despite the perfect start and growing momentum in the visiting ranks, Everton were in no mood to stand aside. An entertaining 249th edition of the most played derby in English football ended in a deserved draw after Jeremie Frimpong\u2019s unfortunate own goal cancelled out Dom",
+    "data": {
+      "headline": "EVERTON BATTLE BACK TO DRAW",
+      "subhead": "with Liverpool in frantic Merseyside derby",
+      "caption": "Everton battle back to draw with Liverpool in frantic Merseyside derby"
+    },
+    "score": 100.0,
+    "fingerprint": "7f59d40eea719caa"
+  },
+  "queued_at": "2026-11-29T15:56:50.056243+00:00"
+}
