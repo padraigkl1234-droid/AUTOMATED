@@ -1,0 +1,31 @@
+{
+  "fingerprint": "d727d871c58b6837",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "'We made life very difficult for ourselves' - Arteta",
+  "full_caption": "'We made life very difficult for ourselves' - Arteta\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#afc"
+  ],
+  "image_path": "out/d727d871c58b6837_story.png",
+  "video_path": "out/d727d871c58b6837_story.mp4",
+  "story": {
+    "title": "'We made life very difficult for ourselves' - Arteta",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-11-29T19:46:05+00:00",
+    "summary": "Arsenal manager Mikel Arteta is left to rue mistakes his side made in their draw with Man City, both on the ball and in front of goal, saying he doesn't know why they occured.",
+    "data": {
+      "headline": "'WE MADE LIFE VERY DIFFICULT FOR OURSELVES'",
+      "subhead": "Arteta",
+      "caption": "'We made life very difficult for ourselves' - Arteta"
+    },
+    "score": 85.0,
+    "fingerprint": "d727d871c58b6837"
+  },
+  "queued_at": "2026-11-29T20:12:02.879948+00:00"
+}
