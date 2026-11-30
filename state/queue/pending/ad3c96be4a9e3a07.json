@@ -1,0 +1,33 @@
+{
+  "fingerprint": "ad3c96be4a9e3a07",
+  "slot_id": "night_results",
+  "template": "score_card",
+  "caption": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+  "full_caption": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #matchday #fcbarcelona #juventus",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#matchday",
+    "#fcbarcelona",
+    "#juventus"
+  ],
+  "image_path": "out/ad3c96be4a9e3a07_story.png",
+  "video_path": "out/ad3c96be4a9e3a07_story.mp4",
+  "story": {
+    "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+    "kind": "result",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+    "published_at": "2026-11-29T23:09:40+00:00",
+    "summary": "Deportivo 1-5 Barcelona, Dortmund 1-2 LeverkusenComo outclass Juventus, Napoli held at SassuoloRaphinha hit a \u2060second-half hat-trick as Barcelona crushed \u2060Deportivo A \u2060Coru\u00f1a \u200b5-1 at Riazor on Sunday \u2060to move five points clear at \u2060the top of \u200bLa Liga \u200cbefore next \u200cweek\u2019s showdown with \u200ctheir nearest challengers Atl\u00e9tico Madrid.Lamine Yamal and Dani Olmo also scored as Hansi Flick\u2019s \u200cside climbed t",
+    "data": {
+      "headline": "EUROPEAN FOOTBALL",
+      "subhead": "Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+      "caption": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss"
+    },
+    "score": 92.0,
+    "fingerprint": "ad3c96be4a9e3a07"
+  },
+  "queued_at": "2026-11-30T03:11:50.975746+00:00"
+}
