@@ -1,0 +1,33 @@
+{
+  "fingerprint": "df24f651aa6d6966",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Manchester City cheats verdict leaves feeling in squad that referees are doing them no favours",
+  "full_caption": "Manchester City cheats verdict leaves feeling in squad that referees are doing them no favours\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #mcfc #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mcfc",
+    "#afc"
+  ],
+  "image_path": "out/df24f651aa6d6966_story.png",
+  "video_path": "out/df24f651aa6d6966_story.mp4",
+  "story": {
+    "title": "Manchester City cheats verdict leaves feeling in squad that referees are doing them no favours",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/30/manchester-city-feeling-in-squad-referees-no-favours-cheats-verdict-arsenal-premier-league",
+    "published_at": "2026-11-30T14:20:55+00:00",
+    "summary": "City angry at several decisions during draw at ArsenalPlayers reluctant to go public with appeal result pendingManchester City continue to rage about the refereeing decisions in the 2-2 draw at Arsenal on Sunday, with there being a view inside the dressing room that officials are doing them no favours because of the club\u2019s off\u2011field situation.City were found guilty in September of more than 100 br",
+    "data": {
+      "headline": "MANCHESTER CITY CHEATS VERDICT LEAVES",
+      "subhead": "feeling in squad that referees are doing them no favours",
+      "caption": "Manchester City cheats verdict leaves feeling in squad that referees are doing them no favours"
+    },
+    "score": 105.0,
+    "fingerprint": "df24f651aa6d6966"
+  },
+  "queued_at": "2026-11-30T19:51:24.580323+00:00"
+}
