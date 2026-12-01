@@ -1,0 +1,36 @@
+{
+  "fingerprint": "a42aa950deb6d0ce",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
+  "full_caption": "Palace & Sunderland eye Richarlison - Tuesday's gossip\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #thfc #fcbarcelona #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#thfc",
+    "#fcbarcelona",
+    "#inter"
+  ],
+  "image_path": "out/a42aa950deb6d0ce_story.png",
+  "video_path": "out/a42aa950deb6d0ce_story.mp4",
+  "story": {
+    "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-11-30T22:31:20+00:00",
+    "summary": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish striker Wiktor Nowak, plus more.",
+    "data": {
+      "corroborations": [
+        "Sky Sports"
+      ],
+      "headline": "PALACE & SUNDERLAND EYE RICHARLISON",
+      "subhead": "Tuesday's gossip",
+      "caption": "Palace & Sunderland eye Richarlison - Tuesday's gossip"
+    },
+    "score": 76.0,
+    "fingerprint": "a42aa950deb6d0ce"
+  },
+  "queued_at": "2026-12-01T01:32:01.548376+00:00"
+}
