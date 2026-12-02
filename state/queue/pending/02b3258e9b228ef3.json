@@ -1,7 +1,7 @@
 {
   "fingerprint": "02b3258e9b228ef3",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "\u2018Toxic\u2019 and \u2018ludicrous\u2019: dire form is feeding Manchester United fans\u2019 sense of doom",
   "full_caption": "\u2018Toxic\u2019 and \u2018ludicrous\u2019: dire form is feeding Manchester United fans\u2019 sense of doom\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #mufc",
   "hashtags": [
@@ -28,5 +28,5 @@
     "score": 98.0,
     "fingerprint": "02b3258e9b228ef3"
   },
-  "queued_at": "2026-12-02T14:21:32.659723+00:00"
+  "queued_at": "2026-12-02T17:17:28.441328+00:00"
 }
