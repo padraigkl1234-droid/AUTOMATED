@@ -1,0 +1,32 @@
+{
+  "fingerprint": "02b3258e9b228ef3",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "\u2018Toxic\u2019 and \u2018ludicrous\u2019: dire form is feeding Manchester United fans\u2019 sense of doom",
+  "full_caption": "\u2018Toxic\u2019 and \u2018ludicrous\u2019: dire form is feeding Manchester United fans\u2019 sense of doom\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mufc"
+  ],
+  "image_path": "out/02b3258e9b228ef3_story.png",
+  "video_path": "out/02b3258e9b228ef3_story.mp4",
+  "story": {
+    "title": "\u2018Toxic\u2019 and \u2018ludicrous\u2019: dire form is feeding Manchester United fans\u2019 sense of doom",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom",
+    "published_at": "2026-12-02T08:00:26+00:00",
+    "summary": "Fury is growing in the stands at Old Trafford with two successive 4-0 defeats fuelling talk of relegationTwelve Premier League games in, Manchester United are in the miserable position of 19th, on to their second head coach, have sacked the director of football and boast one win. Fury at Old Trafford is growing, recent defeats have focused on the hierarchy\u2019s failure and Jason Wilcox\u2019s exit on Tues",
+    "data": {
+      "headline": "\u2018TOXIC\u2019 AND \u2018LUDICROUS\u2019",
+      "subhead": "dire form is feeding Manchester United fans\u2019 sense of doom",
+      "caption": "\u2018Toxic\u2019 and \u2018ludicrous\u2019: dire form is feeding Manchester United fans\u2019 sense of doom"
+    },
+    "score": 98.0,
+    "fingerprint": "02b3258e9b228ef3"
+  },
+  "queued_at": "2026-12-02T14:21:32.659723+00:00"
+}
