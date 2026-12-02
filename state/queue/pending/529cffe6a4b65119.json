@@ -1,0 +1,34 @@
+{
+  "fingerprint": "529cffe6a4b65119",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Bayern still want Ngumoha deal - Wednesday's gossip",
+  "full_caption": "Bayern still want Ngumoha deal - Wednesday's gossip\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #mufc #fcbayern #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mufc",
+    "#fcbayern",
+    "#inter"
+  ],
+  "image_path": "out/529cffe6a4b65119_story.png",
+  "video_path": "out/529cffe6a4b65119_story.mp4",
+  "story": {
+    "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-01T22:51:38+00:00",
+    "summary": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
+    "data": {
+      "headline": "BAYERN STILL WANT NGUMOHA DEAL",
+      "subhead": "Wednesday's gossip",
+      "caption": "Bayern still want Ngumoha deal - Wednesday's gossip"
+    },
+    "score": 105.0,
+    "fingerprint": "529cffe6a4b65119"
+  },
+  "queued_at": "2026-12-02T03:48:51.885848+00:00"
+}
