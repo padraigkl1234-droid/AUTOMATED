@@ -1,0 +1,32 @@
+{
+  "fingerprint": "3c11b998b83d9137",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Yoro red card unanimously backed by panel",
+  "full_caption": "Yoro red card unanimously backed by panel\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #mufc #lfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc",
+    "#lfc"
+  ],
+  "image_path": "out/3c11b998b83d9137_story.png",
+  "video_path": "out/3c11b998b83d9137_story.mp4",
+  "story": {
+    "title": "Yoro red card unanimously backed by panel",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-02T10:20:49+00:00",
+    "summary": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.",
+    "data": {
+      "headline": "YORO RED CARD UNANIMOUSLY BACKED",
+      "subhead": "by panel",
+      "caption": "Yoro red card unanimously backed by panel"
+    },
+    "score": 85.0,
+    "fingerprint": "3c11b998b83d9137"
+  },
+  "queued_at": "2026-12-02T10:28:33.677623+00:00"
+}
