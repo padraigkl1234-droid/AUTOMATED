@@ -1,7 +1,7 @@
 {
   "fingerprint": "004a25af08c9a913",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Robbie Savage can move on from Cambridge beating Posh but I\u2019m still enjoying it | Max Rushden",
   "full_caption": "Robbie Savage can move on from Cambridge beating Posh but I\u2019m still enjoying it | Max Rushden\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews",
   "hashtags": [
@@ -24,8 +24,8 @@
       "subhead": "on from Cambridge beating Posh but I\u2019m still enjoying it | Max",
       "caption": "Robbie Savage can move on from Cambridge beating Posh but I\u2019m still enjoying it | Max Rushden"
     },
-    "score": 85.0,
+    "score": 78.0,
     "fingerprint": "004a25af08c9a913"
   },
-  "queued_at": "2026-12-03T18:41:04.317686+00:00"
+  "queued_at": "2026-12-03T21:37:09.056223+00:00"
 }
