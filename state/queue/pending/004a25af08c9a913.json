@@ -1,0 +1,31 @@
+{
+  "fingerprint": "004a25af08c9a913",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Robbie Savage can move on from Cambridge beating Posh but I\u2019m still enjoying it | Max Rushden",
+  "full_caption": "Robbie Savage can move on from Cambridge beating Posh but I\u2019m still enjoying it | Max Rushden\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews"
+  ],
+  "image_path": "out/004a25af08c9a913_story.png",
+  "video_path": "out/004a25af08c9a913_story.mp4",
+  "story": {
+    "title": "Robbie Savage can move on from Cambridge beating Posh but I\u2019m still enjoying it | Max Rushden",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/03/robbie-savage-cambridge-peterborough",
+    "published_at": "2026-12-03T13:32:40+00:00",
+    "summary": "Peterborough manager was presenting 606 the day after Cambridge\u2019s first win at their arch-rivals in 32 years, which suits me just fineUntil last weekend, Cambridge United hadn\u2019t won at their arch-rivals Peterborough since 3 December 1994. A 2-0 win in the FA Cup. It\u2019s so long ago I couldn\u2019t remember being there until I watched a Look East report on YouTube featuring the local news stalwart Mike Li",
+    "data": {
+      "headline": "ROBBIE SAVAGE CAN MOVE",
+      "subhead": "on from Cambridge beating Posh but I\u2019m still enjoying it | Max",
+      "caption": "Robbie Savage can move on from Cambridge beating Posh but I\u2019m still enjoying it | Max Rushden"
+    },
+    "score": 85.0,
+    "fingerprint": "004a25af08c9a913"
+  },
+  "queued_at": "2026-12-03T18:41:04.317686+00:00"
+}
