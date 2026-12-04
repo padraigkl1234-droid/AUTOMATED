@@ -1,0 +1,32 @@
+{
+  "fingerprint": "76e755f120c3e124",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Van Dijk feels club museum visit helps players learn \u2018good things and tragedy\u2019 at Liverpool",
+  "full_caption": "Van Dijk feels club museum visit helps players learn \u2018good things and tragedy\u2019 at Liverpool\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #lfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#lfc"
+  ],
+  "image_path": "out/76e755f120c3e124_story.png",
+  "video_path": "out/76e755f120c3e124_story.mp4",
+  "story": {
+    "title": "Van Dijk feels club museum visit helps players learn \u2018good things and tragedy\u2019 at Liverpool",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
+    "published_at": "2026-12-04T22:34:18+00:00",
+    "summary": "Captain organised tour for entire first-team squadTrey Nyoni rewarded for form with six-year contractVirgil van Dijk has explained his thinking behind organising a visit to Liverpool\u2019s museum for the first-team squad, saying he hopes new players will draw inspiration from the six European Cups on display and learn more about Hillsborough and the club\u2019s connection to the city.The Liverpool captain ",
+    "data": {
+      "headline": "VAN DIJK FEELS CLUB MUSEUM",
+      "subhead": "visit helps players learn \u2018good things and tragedy\u2019 at Liverpool",
+      "caption": "Van Dijk feels club museum visit helps players learn \u2018good things and tragedy\u2019 at Liverpool"
+    },
+    "score": 113.0,
+    "fingerprint": "76e755f120c3e124"
+  },
+  "queued_at": "2026-12-04T23:42:36.151622+00:00"
+}
