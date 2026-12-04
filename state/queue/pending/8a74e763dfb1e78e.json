@@ -1,0 +1,32 @@
+{
+  "fingerprint": "8a74e763dfb1e78e",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Premier League news: Maresca tells Pro Ref to release tapes; Dowman not being loaned out",
+  "full_caption": "Premier League news: Maresca tells Pro Ref to release tapes; Dowman not being loaned out\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#afc"
+  ],
+  "image_path": "out/8a74e763dfb1e78e_story.png",
+  "video_path": "out/8a74e763dfb1e78e_story.mp4",
+  "story": {
+    "title": "Premier League news: Maresca tells Pro Ref to release tapes; Dowman not being loaned out",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
+    "published_at": "2026-12-04T14:41:40+00:00",
+    "summary": "Enzo Maresca has called for the VAR audio recordings from last weekend\u2019s Arsenal match to be released, while Mikel Arteta says Max Dowman will not be loaned out in January Continue reading...",
+    "data": {
+      "headline": "PREMIER LEAGUE NEWS",
+      "subhead": "Maresca tells Pro Ref to release tapes; Dowman not being loaned out",
+      "caption": "Premier League news: Maresca tells Pro Ref to release tapes; Dowman not being loaned out"
+    },
+    "score": 120.0,
+    "fingerprint": "8a74e763dfb1e78e"
+  },
+  "queued_at": "2026-12-04T15:34:31.058861+00:00"
+}
