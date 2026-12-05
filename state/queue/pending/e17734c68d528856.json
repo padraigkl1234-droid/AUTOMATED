@@ -1,0 +1,31 @@
+{
+  "fingerprint": "e17734c68d528856",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+  "full_caption": "Man Utd v Coventry kicks off 95 minutes late after fan blockade\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc"
+  ],
+  "image_path": "out/e17734c68d528856_story.png",
+  "video_path": "out/e17734c68d528856_story.mp4",
+  "story": {
+    "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-05T19:27:35+00:00",
+    "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+    "data": {
+      "headline": "MAN UTD V COVENTRY KICKS",
+      "subhead": "off 95 minutes late after fan blockade",
+      "caption": "Man Utd v Coventry kicks off 95 minutes late after fan blockade"
+    },
+    "score": 85.0,
+    "fingerprint": "e17734c68d528856"
+  },
+  "queued_at": "2026-12-05T20:08:14.530195+00:00"
+}
