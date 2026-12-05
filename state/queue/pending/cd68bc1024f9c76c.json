@@ -1,0 +1,32 @@
+{
+  "fingerprint": "cd68bc1024f9c76c",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+  "full_caption": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #matchday #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#matchday",
+    "#inter"
+  ],
+  "image_path": "out/cd68bc1024f9c76c_story.png",
+  "video_path": "out/cd68bc1024f9c76c_story.mp4",
+  "story": {
+    "title": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+    "kind": "result",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/05/uswnt-mexico-concacaf-w-championship-third-place-evelyn-shores",
+    "published_at": "2026-12-05T22:28:32+00:00",
+    "summary": "Shores breaks 1-1 deadlock in the 73rd minuteAshley Sanchez adds third in 3-1 win over MexicoUS finish with 10 after Claire Hutton injuryEvelyn Shores scored her first international goal in the 73rd minute to lift the US women\u2019s national team to a 3-1 victory over Mexico in the third-place match of the Concacaf W Championship on Saturday in Houston.Shores turned in the rebound from close range aft",
+    "data": {
+      "headline": "EVELYN SHORES SCORES FIRST US",
+      "subhead": "goal as Americans beat Mexico to finish third",
+      "caption": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third"
+    },
+    "score": 99.0,
+    "fingerprint": "cd68bc1024f9c76c"
+  },
+  "queued_at": "2026-12-05T22:58:48.352066+00:00"
+}
