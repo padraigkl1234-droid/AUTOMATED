@@ -1,0 +1,34 @@
+{
+  "fingerprint": "101cd5387be36965",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest",
+  "full_caption": "Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest\n\n\ud83d\udcf0 ESPN\n\n#football #soccer #transfernews #lfc #fcbayern #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#lfc",
+    "#fcbayern",
+    "#inter"
+  ],
+  "image_path": "out/101cd5387be36965_story.png",
+  "video_path": "out/101cd5387be36965_story.mp4",
+  "story": {
+    "title": "Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich",
+    "published_at": "2026-12-05T11:03:12+00:00",
+    "summary": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
+    "data": {
+      "headline": "TRANSFER RUMORS, NEWS",
+      "subhead": "Liverpool under pressure to extend Rio Ngumoha amid Bayern interest",
+      "caption": "Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest"
+    },
+    "score": 95.0,
+    "fingerprint": "101cd5387be36965"
+  },
+  "queued_at": "2026-12-05T16:01:04.512307+00:00"
+}
