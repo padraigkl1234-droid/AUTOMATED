@@ -1,0 +1,32 @@
+{
+  "fingerprint": "3f6eded13640e720",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
+  "full_caption": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #mcfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mcfc"
+  ],
+  "image_path": "out/3f6eded13640e720_story.png",
+  "video_path": "out/3f6eded13640e720_story.mp4",
+  "story": {
+    "title": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
+    "published_at": "2026-12-06T14:51:44+00:00",
+    "summary": "Document says \u2018highest level\u2019 at club knew about the schemeCity: ruling contain \u2018clear material errors, of law, principle and fact\u2019The independent commission that found Manchester City guilty of more than 100 breaches of financial rules in September concluded that at least eight senior figures at the club were aware they were operating a disguised funding scheme \u2013 but not the owner, Sheikh Mansour",
+    "data": {
+      "headline": "AL-MUBARAK AND SORIANO KNEW ABOUT",
+      "subhead": "Manchester City sham contracts, says full judgment",
+      "caption": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment"
+    },
+    "score": 105.0,
+    "fingerprint": "3f6eded13640e720"
+  },
+  "queued_at": "2026-12-06T16:03:19.420936+00:00"
+}
