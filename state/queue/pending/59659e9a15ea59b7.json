@@ -1,0 +1,33 @@
+{
+  "fingerprint": "59659e9a15ea59b7",
+  "slot_id": "night_results",
+  "template": "score_card",
+  "caption": "Xabi Alonso\u2019s Chelsea show true colours at last with Emegha at their beating heart | Jonathan WIlson",
+  "full_caption": "Xabi Alonso\u2019s Chelsea show true colours at last with Emegha at their beating heart | Jonathan WIlson\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #matchday #lfc #cfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#matchday",
+    "#lfc",
+    "#cfc"
+  ],
+  "image_path": "out/59659e9a15ea59b7_story.png",
+  "video_path": "out/59659e9a15ea59b7_story.mp4",
+  "story": {
+    "title": "Xabi Alonso\u2019s Chelsea show true colours at last with Emegha at their beating heart | Jonathan WIlson",
+    "kind": "result",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
+    "published_at": "2026-12-05T17:59:26+00:00",
+    "summary": "A performance of real conviction and verve against a flagging Liverpool offers a turning point for a manager finally arriving at his most potent XIIt\u2019s remarkable the difference three days can make. In the fourth minute of added time against Crystal Palace on Wednesday, Xabi Alonso was facing a fourth straight defeat and rumours were swirling that his job was under threat. Barely 65 hours later, h",
+    "data": {
+      "headline": "XABI ALONSO\u2019S CHELSEA SHOW TRUE",
+      "subhead": "colours at last with Emegha at their beating heart | Jonathan WIlson",
+      "caption": "Xabi Alonso\u2019s Chelsea show true colours at last with Emegha at their beating heart | Jonathan WIlson"
+    },
+    "score": 85.0,
+    "fingerprint": "59659e9a15ea59b7"
+  },
+  "queued_at": "2026-12-06T03:01:32.503999+00:00"
+}
