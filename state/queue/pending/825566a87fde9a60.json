@@ -1,0 +1,32 @@
+{
+  "fingerprint": "825566a87fde9a60",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Arsenal performance 'incredible' but team must 'improve' - Arteta",
+  "full_caption": "Arsenal performance 'incredible' but team must 'improve' - Arteta\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #afc #thfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#afc",
+    "#thfc"
+  ],
+  "image_path": "out/825566a87fde9a60_story.png",
+  "video_path": "out/825566a87fde9a60_story.mp4",
+  "story": {
+    "title": "Arsenal performance 'incredible' but team must 'improve' - Arteta",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-06T19:30:57+00:00",
+    "summary": "Arsenal manager Mikel Arteta praises his sides \"incredible\" performance after their 1-1 draw away to Tottenham extends their lead at the top of the Premier League to four points.",
+    "data": {
+      "headline": "ARSENAL PERFORMANCE 'INCREDIBLE' BUT TEAM MUST 'IMPROVE'",
+      "subhead": "Arteta",
+      "caption": "Arsenal performance 'incredible' but team must 'improve' - Arteta"
+    },
+    "score": 85.0,
+    "fingerprint": "825566a87fde9a60"
+  },
+  "queued_at": "2026-12-06T20:08:31.348479+00:00"
+}
