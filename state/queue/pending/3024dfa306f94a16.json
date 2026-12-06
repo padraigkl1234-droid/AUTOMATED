@@ -1,0 +1,33 @@
+{
+  "fingerprint": "3024dfa306f94a16",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Arteta defends Arsenal's winless run amid calls for January signings",
+  "full_caption": "Arteta defends Arsenal's winless run amid calls for January signings\n\n\ud83d\udcf0 Sky Sports\n\n#football #soccer #transfernews #afc #thfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#afc",
+    "#thfc"
+  ],
+  "image_path": "out/3024dfa306f94a16_story.png",
+  "video_path": "out/3024dfa306f94a16_story.mp4",
+  "story": {
+    "title": "Arteta defends Arsenal's winless run amid calls for January signings",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12040/13620989/arsenal-boss-mikel-arteta-defends-gunners-five-match-winless-run-amid-calls-for-signings-in-january-transfer-window",
+    "published_at": "2026-12-06T21:15:00+00:00",
+    "summary": "Mikel Arteta has defended Arsenal's five-match winless streak - stating \"tell me a team in Europe that has lost just once by December\" - following the Premier League champions' 1-1 draw at Tottenham.",
+    "data": {
+      "headline": "ARTETA DEFENDS ARSENAL'S WINLESS RUN",
+      "subhead": "amid calls for January signings",
+      "caption": "Arteta defends Arsenal's winless run amid calls for January signings"
+    },
+    "score": 103.0,
+    "fingerprint": "3024dfa306f94a16"
+  },
+  "queued_at": "2026-12-06T23:07:39.466771+00:00"
+}
