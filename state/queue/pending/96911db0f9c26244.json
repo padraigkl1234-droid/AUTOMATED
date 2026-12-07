@@ -1,0 +1,34 @@
+{
+  "fingerprint": "96911db0f9c26244",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Norwich boss Clement to take medical leave from club",
+  "full_caption": "Norwich boss Clement to take medical leave from club\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews"
+  ],
+  "image_path": "out/96911db0f9c26244_story.png",
+  "video_path": "out/96911db0f9c26244_story.mp4",
+  "story": {
+    "title": "Norwich boss Clement to take medical leave from club",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-07T16:34:55+00:00",
+    "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
+    "data": {
+      "corroborations": [
+        "Sky Sports"
+      ],
+      "headline": "NORWICH BOSS CLEMENT TO TAKE",
+      "subhead": "medical leave from club",
+      "caption": "Norwich boss Clement to take medical leave from club"
+    },
+    "score": 91.0,
+    "fingerprint": "96911db0f9c26244"
+  },
+  "queued_at": "2026-12-07T20:30:29.739482+00:00"
+}
