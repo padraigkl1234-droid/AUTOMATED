@@ -1,0 +1,35 @@
+{
+  "fingerprint": "9ba5ec8028da5ade",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Arsenal midfielder Rice commits to new long-term contract",
+  "full_caption": "Arsenal midfielder Rice commits to new long-term contract\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#afc"
+  ],
+  "image_path": "out/9ba5ec8028da5ade_story.png",
+  "video_path": "out/9ba5ec8028da5ade_story.mp4",
+  "story": {
+    "title": "Arsenal midfielder Rice commits to new long-term contract",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-08T08:11:06+00:00",
+    "summary": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
+    "data": {
+      "corroborations": [
+        "The Guardian"
+      ],
+      "headline": "ARSENAL MIDFIELDER RICE COMMITS",
+      "subhead": "to new long-term contract",
+      "caption": "Arsenal midfielder Rice commits to new long-term contract"
+    },
+    "score": 104.0,
+    "fingerprint": "9ba5ec8028da5ade"
+  },
+  "queued_at": "2026-12-08T19:16:21.464792+00:00"
+}
