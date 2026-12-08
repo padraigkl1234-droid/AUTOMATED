@@ -1,0 +1,31 @@
+{
+  "fingerprint": "c5bfd660b708e46d",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Pochettino: Man United pre-match plans unchanged after fan protest",
+  "full_caption": "Pochettino: Man United pre-match plans unchanged after fan protest\n\n\ud83d\udcf0 ESPN\n\n#football #soccer #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc"
+  ],
+  "image_path": "out/c5bfd660b708e46d_story.png",
+  "video_path": "out/c5bfd660b708e46d_story.mp4",
+  "story": {
+    "title": "Pochettino: Man United pre-match plans unchanged after fan protest",
+    "kind": "feature",
+    "tier": 2,
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50714433/mauricio-pochettino-man-united-match-plans-fan-protest",
+    "published_at": "2026-12-08T00:46:38+00:00",
+    "summary": "Mauricio Pochettino has said Manchester United will stick to their pre-match plans before facing RB Leipzig despite having their preparations disrupted before playing Coventry.",
+    "data": {
+      "headline": "POCHETTINO: MAN UNITED PRE-MATCH PLANS",
+      "subhead": "unchanged after fan protest",
+      "caption": "Pochettino: Man United pre-match plans unchanged after fan protest"
+    },
+    "score": 75.0,
+    "fingerprint": "c5bfd660b708e46d"
+  },
+  "queued_at": "2026-12-08T01:39:13.297042+00:00"
+}
