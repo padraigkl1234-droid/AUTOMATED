@@ -1,0 +1,34 @@
+{
+  "fingerprint": "ee4b1eacf1e7843c",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Jos\u00e9 Mourinho claims 2018 title should go to his Manchester United side after City verdict",
+  "full_caption": "Jos\u00e9 Mourinho claims 2018 title should go to his Manchester United side after City verdict\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #mufc #mcfc #realmadrid #fcbarcelona",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc",
+    "#mcfc",
+    "#realmadrid",
+    "#fcbarcelona"
+  ],
+  "image_path": "out/ee4b1eacf1e7843c_story.png",
+  "video_path": "out/ee4b1eacf1e7843c_story.mp4",
+  "story": {
+    "title": "Jos\u00e9 Mourinho claims 2018 title should go to his Manchester United side after City verdict",
+    "kind": "feature",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdict",
+    "published_at": "2026-12-08T20:56:34+00:00",
+    "summary": "\u2018I joke with Bernardo \u2026 he can give me his medal\u2019Madrid manager rails at \u2018corruption\u2019 favouring BarcelonaJos\u00e9 Mourinho believes the \u00adPremier League ought to consider \u00adretrospectively awarding the 2017-18 title to his Manchester United team, who finished second to \u00adManchester City, as he reflected on the scandal that has cast a lengthy shadow over the English game.The Real Madrid manager, who is pr",
+    "data": {
+      "headline": "JOS\u00c9 MOURINHO CLAIMS 2018 TITLE",
+      "subhead": "should go to his Manchester United side after City verdict",
+      "caption": "Jos\u00e9 Mourinho claims 2018 title should go to his Manchester United side after City verdict"
+    },
+    "score": 78.0,
+    "fingerprint": "ee4b1eacf1e7843c"
+  },
+  "queued_at": "2026-12-08T23:21:04.120964+00:00"
+}
