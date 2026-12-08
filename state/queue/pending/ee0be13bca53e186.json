@@ -1,0 +1,33 @@
+{
+  "fingerprint": "ee0be13bca53e186",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Man Utd drawn away to Chelsea in FA Cup third round",
+  "full_caption": "Man Utd drawn away to Chelsea in FA Cup third round\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #matchday #mufc #cfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#matchday",
+    "#mufc",
+    "#cfc"
+  ],
+  "image_path": "out/ee0be13bca53e186_story.png",
+  "video_path": "out/ee0be13bca53e186_story.mp4",
+  "story": {
+    "title": "Man Utd drawn away to Chelsea in FA Cup third round",
+    "kind": "result",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-07T19:31:34+00:00",
+    "summary": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
+    "data": {
+      "headline": "MAN UTD DRAWN AWAY",
+      "subhead": "to Chelsea in FA Cup third round",
+      "caption": "Man Utd drawn away to Chelsea in FA Cup third round"
+    },
+    "score": 85.0,
+    "fingerprint": "ee0be13bca53e186"
+  },
+  "queued_at": "2026-12-08T05:34:47.558526+00:00"
+}
