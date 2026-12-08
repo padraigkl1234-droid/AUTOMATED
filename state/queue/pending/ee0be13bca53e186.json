@@ -1,7 +1,7 @@
 {
   "fingerprint": "ee0be13bca53e186",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Man Utd drawn away to Chelsea in FA Cup third round",
   "full_caption": "Man Utd drawn away to Chelsea in FA Cup third round\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #matchday #mufc #cfc",
   "hashtags": [
@@ -29,5 +29,5 @@
     "score": 85.0,
     "fingerprint": "ee0be13bca53e186"
   },
-  "queued_at": "2026-12-08T05:34:47.558526+00:00"
+  "queued_at": "2026-12-08T07:27:48.142065+00:00"
 }
