@@ -1,0 +1,32 @@
+{
+  "fingerprint": "7a9182ad9fd344ed",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Alarming stats highlight Man Utd's need for defensive signings in January",
+  "full_caption": "Alarming stats highlight Man Utd's need for defensive signings in January\n\n\ud83d\udcf0 Sky Sports\n\n#football #soccer #transfernews #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mufc"
+  ],
+  "image_path": "out/7a9182ad9fd344ed_story.png",
+  "video_path": "out/7a9182ad9fd344ed_story.mp4",
+  "story": {
+    "title": "Alarming stats highlight Man Utd's need for defensive signings in January",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12040/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
+    "published_at": "2026-12-08T23:51:00+00:00",
+    "summary": "Manchester United's urgent need for defensive reinforcements in the January transfer window was laid bare in the 1-1 Champions League draw with RB Leipzig.",
+    "data": {
+      "headline": "ALARMING STATS HIGHLIGHT MAN UTD'S",
+      "subhead": "need for defensive signings in January",
+      "caption": "Alarming stats highlight Man Utd's need for defensive signings in January"
+    },
+    "score": 103.0,
+    "fingerprint": "7a9182ad9fd344ed"
+  },
+  "queued_at": "2026-12-09T02:23:35.530112+00:00"
+}
