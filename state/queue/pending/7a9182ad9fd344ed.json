@@ -1,7 +1,7 @@
 {
   "fingerprint": "7a9182ad9fd344ed",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Alarming stats highlight Man Utd's need for defensive signings in January",
   "full_caption": "Alarming stats highlight Man Utd's need for defensive signings in January\n\n\ud83d\udcf0 Sky Sports\n\n#football #soccer #transfernews #mufc",
   "hashtags": [
@@ -25,8 +25,8 @@
       "subhead": "need for defensive signings in January",
       "caption": "Alarming stats highlight Man Utd's need for defensive signings in January"
     },
-    "score": 103.0,
+    "score": 88.0,
     "fingerprint": "7a9182ad9fd344ed"
   },
-  "queued_at": "2026-12-09T02:23:35.530112+00:00"
+  "queued_at": "2026-12-09T06:30:01.583497+00:00"
 }
