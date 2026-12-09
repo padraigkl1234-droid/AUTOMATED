@@ -1,0 +1,32 @@
+{
+  "fingerprint": "fb63a50c36cf4b6f",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Palmeiras win 'Derby of the Americas,' move step closer to PSG final",
+  "full_caption": "Palmeiras win 'Derby of the Americas,' move step closer to PSG final\n\n\ud83d\udcf0 ESPN\n\n#football #soccer #transfernews #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#inter"
+  ],
+  "image_path": "out/fb63a50c36cf4b6f_story.png",
+  "video_path": "out/fb63a50c36cf4b6f_story.mp4",
+  "story": {
+    "title": "Palmeiras win 'Derby of the Americas,' move step closer to PSG final",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50733844/intercontinental-cup-2026-palmeiras-toluca-psg-derby-americas",
+    "published_at": "2026-12-09T21:23:35+00:00",
+    "summary": "Brazilian club Palmeiras secured a 2-1 victory over Mexico's Toluca in the Intercontinental Cup to claim the \"Derby of the Americas.\"",
+    "data": {
+      "headline": "PALMEIRAS WIN 'DERBY",
+      "subhead": "of the Americas,' move step closer to PSG final",
+      "caption": "Palmeiras win 'Derby of the Americas,' move step closer to PSG final"
+    },
+    "score": 102.0,
+    "fingerprint": "fb63a50c36cf4b6f"
+  },
+  "queued_at": "2026-12-09T21:56:16.066987+00:00"
+}
