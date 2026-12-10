@@ -1,0 +1,32 @@
+{
+  "fingerprint": "39ad9672847c6f38",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Man Utd hang on for stuttering draw against Leipzig",
+  "full_caption": "Man Utd hang on for stuttering draw against Leipzig\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #matchday #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#matchday",
+    "#mufc"
+  ],
+  "image_path": "out/39ad9672847c6f38_story.png",
+  "video_path": "out/39ad9672847c6f38_story.mp4",
+  "story": {
+    "title": "Man Utd hang on for stuttering draw against Leipzig",
+    "kind": "result",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cx1l0975vpe6o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-09T21:59:33+00:00",
+    "summary": "Manchester United are held to a 1-1 draw against RB Leipzig as the German side miss a number of chances to secure victory at Old Trafford in the league phase of the Champions League.",
+    "data": {
+      "headline": "MAN UTD HANG",
+      "subhead": "on for stuttering draw against Leipzig",
+      "caption": "Man Utd hang on for stuttering draw against Leipzig"
+    },
+    "score": 85.0,
+    "fingerprint": "39ad9672847c6f38"
+  },
+  "queued_at": "2026-12-10T06:39:44.720399+00:00"
+}
