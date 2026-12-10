@@ -1,0 +1,31 @@
+{
+  "fingerprint": "7247113bbe20a8ab",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "What went wrong for Liverpool late on against Porto?",
+  "full_caption": "What went wrong for Liverpool late on against Porto?\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #lfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#lfc"
+  ],
+  "image_path": "out/7247113bbe20a8ab_story.png",
+  "video_path": "out/7247113bbe20a8ab_story.mp4",
+  "story": {
+    "title": "What went wrong for Liverpool late on against Porto?",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/videos/cwz0k20kkmzzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-09T23:42:00+00:00",
+    "summary": "Champions League analysts Stephen Warnock, Nedum Onuoha and Rory Smith look at what went wrong for Liverpool after they conceded two late goals to lose at home to Porto.",
+    "data": {
+      "headline": "WHAT WENT WRONG FOR LIVERPOOL",
+      "subhead": "late on against Porto?",
+      "caption": "What went wrong for Liverpool late on against Porto?"
+    },
+    "score": 78.0,
+    "fingerprint": "7247113bbe20a8ab"
+  },
+  "queued_at": "2026-12-10T02:41:54.163553+00:00"
+}
