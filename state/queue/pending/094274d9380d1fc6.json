@@ -1,0 +1,32 @@
+{
+  "fingerprint": "094274d9380d1fc6",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+  "full_caption": "Man Utd unlikely to get Wilcox replacement before transfer window shuts\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mufc"
+  ],
+  "image_path": "out/094274d9380d1fc6_story.png",
+  "video_path": "out/094274d9380d1fc6_story.mp4",
+  "story": {
+    "title": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T13:00:11+00:00",
+    "summary": "Manchester United do not expect to appoint Jason Wilcox's replacement as director of football until after the transfer window closes on 1 February.",
+    "data": {
+      "headline": "MAN UTD UNLIKELY TO GET",
+      "subhead": "Wilcox replacement before transfer window shuts",
+      "caption": "Man Utd unlikely to get Wilcox replacement before transfer window shuts"
+    },
+    "score": 98.0,
+    "fingerprint": "094274d9380d1fc6"
+  },
+  "queued_at": "2026-12-10T23:41:12.080613+00:00"
+}
