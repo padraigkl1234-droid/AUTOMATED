@@ -1,0 +1,33 @@
+{
+  "fingerprint": "af92eecfca941fae",
+  "slot_id": "night_results",
+  "template": "score_card",
+  "caption": "Women\u2019s World Cup draw, Premier League latest and more: football news \u2013 live",
+  "full_caption": "Women\u2019s World Cup draw, Premier League latest and more: football news \u2013 live\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #matchday #mcfc #cfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#matchday",
+    "#mcfc",
+    "#cfc"
+  ],
+  "image_path": "out/af92eecfca941fae_story.png",
+  "video_path": "out/af92eecfca941fae_story.mp4",
+  "story": {
+    "title": "Women\u2019s World Cup draw, Premier League latest and more: football news \u2013 live",
+    "kind": "result",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live",
+    "published_at": "2026-12-11T11:17:34+00:00",
+    "summary": "All the latest heading into a busy weekend\u2019s actionPremier League: 10 things to look out for | Mail TahaChelsea against Manchester City is the standout fixture of the Premier League weekend, and this is quite the stat. The last time Chelsea beat City? Kai Havertz with the winner in the Champions League final. Continue reading...",
+    "data": {
+      "headline": "WOMEN\u2019S WORLD CUP DRAW, PREMIER",
+      "subhead": "League latest and more: football news \u2013 live",
+      "caption": "Women\u2019s World Cup draw, Premier League latest and more: football news \u2013 live"
+    },
+    "score": 99.0,
+    "fingerprint": "af92eecfca941fae"
+  },
+  "queued_at": "2026-12-11T11:26:00.623784+00:00"
+}
