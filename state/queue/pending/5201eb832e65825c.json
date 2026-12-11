@@ -1,0 +1,32 @@
+{
+  "fingerprint": "5201eb832e65825c",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Premier League: 10 things to look out for this weekend",
+  "full_caption": "Premier League: 10 things to look out for this weekend\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #lfc #nufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#lfc",
+    "#nufc"
+  ],
+  "image_path": "out/5201eb832e65825c_story.png",
+  "video_path": "out/5201eb832e65825c_story.mp4",
+  "story": {
+    "title": "Premier League: 10 things to look out for this weekend",
+    "kind": "feature",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
+    "published_at": "2026-12-11T00:01:41+00:00",
+    "summary": "Andoni Iraola is searching for Liverpool\u2019s spark, Newcastle are at a crossroads and Sunderland want revenge on ForestIn previous years Fulham could rely on Harry Wilson to take down Brentford. But Wilson left last summer and \u00c1lvaro Arbeloa is counting on different attackers this season. It is a work-in-progress and, despite playing well in many games, Fulham are not winning or scoring enough. They",
+    "data": {
+      "headline": "PREMIER LEAGUE",
+      "subhead": "10 things to look out for this weekend",
+      "caption": "Premier League: 10 things to look out for this weekend"
+    },
+    "score": 70.0,
+    "fingerprint": "5201eb832e65825c"
+  },
+  "queued_at": "2026-12-11T05:35:58.837555+00:00"
+}
