@@ -1,0 +1,34 @@
+{
+  "fingerprint": "8860b9f4a79666b1",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
+  "full_caption": "Unai Emery hands Aston Villa major boost by signing new contract to 2031\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #fcbarcelona #inter #avfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#fcbarcelona",
+    "#inter",
+    "#avfc"
+  ],
+  "image_path": "out/8860b9f4a79666b1_story.png",
+  "video_path": "out/8860b9f4a79666b1_story.mp4",
+  "story": {
+    "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
+    "published_at": "2026-12-10T10:32:00+00:00",
+    "summary": "Villa move to renew deal after interest from other clubsEmery is second-longest serving in Premier LeagueUnai Emery has given Aston Villa a major boost by signing a new contract until 2031. Villa have made Emery\u2019s future a priority since the summer and the co-owner Nassef Sawiris stepped up talks the day after their Champions League defeat in Barcelona at the start of last month.Emery has been a t",
+    "data": {
+      "headline": "UNAI EMERY HANDS ASTON VILLA",
+      "subhead": "major boost by signing new contract to 2031",
+      "caption": "Unai Emery hands Aston Villa major boost by signing new contract to 2031"
+    },
+    "score": 85.0,
+    "fingerprint": "8860b9f4a79666b1"
+  },
+  "queued_at": "2026-12-11T08:23:33.437082+00:00"
+}
