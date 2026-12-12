@@ -1,0 +1,32 @@
+{
+  "fingerprint": "2513ddaf398f6a0e",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
+  "full_caption": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mufc"
+  ],
+  "image_path": "out/2513ddaf398f6a0e_story.png",
+  "video_path": "out/2513ddaf398f6a0e_story.mp4",
+  "story": {
+    "title": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/12/ghosts-of-1972-are-knocking-as-spooked-united-face-a-palace-side-showing-signs-of-life",
+    "published_at": "2026-12-12T20:00:43+00:00",
+    "summary": "Just like the 5-0 drubbing by Crystal Palace 54 years ago, Sunday is a pivotal moment for the top flight\u2019s bottom two clubsIt was 54 years ago next Wednesday that Manchester United went to Crystal Palace and hit what remains their postwar nadir. As it will be when they meet at Selhurst Park on Sunday, United were second-bottom and Palace bottom. \u201cPalace were awful and they won 5-0,\u201d said Denis Law",
+    "data": {
+      "headline": "GHOSTS OF 1972 ARE KNOCKING",
+      "subhead": "as spooked United face a Palace side showing signs of life |",
+      "caption": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson"
+    },
+    "score": 113.0,
+    "fingerprint": "2513ddaf398f6a0e"
+  },
+  "queued_at": "2026-12-12T22:51:12.699183+00:00"
+}
