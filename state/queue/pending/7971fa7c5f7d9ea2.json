@@ -3,11 +3,12 @@
   "slot_id": "midday_talking_point",
   "template": "quote_card",
   "caption": "Premier League team news: predicted lineups for the weekend action",
-  "full_caption": "Premier League team news: predicted lineups for the weekend action\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #lfc #cfc",
+  "full_caption": "Premier League team news: predicted lineups for the weekend action\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #mcfc #afc #cfc",
   "hashtags": [
     "#football",
     "#soccer",
-    "#lfc",
+    "#mcfc",
+    "#afc",
     "#cfc"
   ],
   "image_path": "out/7971fa7c5f7d9ea2_story.png",
@@ -17,16 +18,16 @@
     "kind": "feature",
     "tier": 1,
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-team-news-predicted-lineups-weekend",
-    "published_at": "2026-12-04T18:12:32+00:00",
-    "summary": "Chelsea take on Liverpool on Saturday lunchtime while Sunday includes the Tyne-Wear and north London derbiesSaturday 12.30pm TNT Sports 1 Venue Stamford Bridge Continue reading...",
+    "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-team-news-predicted-lineups-for-weekend-action",
+    "published_at": "2026-12-11T17:59:13+00:00",
+    "summary": "Arsenal try to end winless run at home to Bournemouth on Sunday after Manchester City host Chelsea on SaturdaySaturday 3pm Venue Craven Cottage Continue reading...",
     "data": {
       "headline": "PREMIER LEAGUE TEAM NEWS",
       "subhead": "predicted lineups for the weekend action",
       "caption": "Premier League team news: predicted lineups for the weekend action"
     },
-    "score": 78.0,
+    "score": 63.0,
     "fingerprint": "7971fa7c5f7d9ea2"
   },
-  "queued_at": "2026-12-04T20:32:27.703410+00:00"
+  "queued_at": "2026-12-12T05:32:26.260113+00:00"
 }
