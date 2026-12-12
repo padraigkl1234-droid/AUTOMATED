@@ -1,0 +1,34 @@
+{
+  "fingerprint": "8bd7adb35243ce46",
+  "slot_id": "night_results",
+  "template": "score_card",
+  "caption": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
+  "full_caption": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens\n\n\ud83d\udcf0 ESPN\n\n#football #soccer #transfernews #mcfc #fcbarcelona #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mcfc",
+    "#fcbarcelona",
+    "#inter"
+  ],
+  "image_path": "out/8bd7adb35243ce46_story.png",
+  "video_path": "out/8bd7adb35243ce46_story.mp4",
+  "story": {
+    "title": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+    "published_at": "2026-12-12T09:23:24+00:00",
+    "summary": "Erling Haaland would be interested in a move to Barcelona if he was to leave Manchester City. Transfer Talk has the latest.",
+    "data": {
+      "headline": "TRANSFER RUMORS, NEWS",
+      "subhead": "Haaland wants Barcelona if Man City exit happens",
+      "caption": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens"
+    },
+    "score": 103.0,
+    "fingerprint": "8bd7adb35243ce46"
+  },
+  "queued_at": "2026-12-12T11:44:52.511270+00:00"
+}
