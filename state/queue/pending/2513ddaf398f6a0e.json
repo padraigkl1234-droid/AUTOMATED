@@ -1,7 +1,7 @@
 {
   "fingerprint": "2513ddaf398f6a0e",
-  "slot_id": "morning_roundup",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
   "full_caption": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #mufc",
   "hashtags": [
@@ -25,8 +25,8 @@
       "subhead": "as spooked United face a Palace side showing signs of life |",
       "caption": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson"
     },
-    "score": 113.0,
+    "score": 85.0,
     "fingerprint": "2513ddaf398f6a0e"
   },
-  "queued_at": "2026-12-12T22:51:12.699183+00:00"
+  "queued_at": "2026-12-13T09:28:52.896433+00:00"
 }
