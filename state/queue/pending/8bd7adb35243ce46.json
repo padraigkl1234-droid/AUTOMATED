@@ -1,7 +1,7 @@
 {
   "fingerprint": "8bd7adb35243ce46",
-  "slot_id": "night_results",
-  "template": "score_card",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
   "caption": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
   "full_caption": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens\n\n\ud83d\udcf0 ESPN\n\n#football #soccer #transfernews #mcfc #fcbarcelona #inter",
   "hashtags": [
@@ -20,7 +20,7 @@
     "tier": 2,
     "source": "ESPN",
     "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
-    "published_at": "2026-12-12T09:23:24+00:00",
+    "published_at": "2026-12-13T04:58:51+00:00",
     "summary": "Erling Haaland would be interested in a move to Barcelona if he was to leave Manchester City. Transfer Talk has the latest.",
     "data": {
       "headline": "TRANSFER RUMORS, NEWS",
@@ -30,5 +30,5 @@
     "score": 103.0,
     "fingerprint": "8bd7adb35243ce46"
   },
-  "queued_at": "2026-12-12T11:44:52.511270+00:00"
+  "queued_at": "2026-12-13T06:47:50.018356+00:00"
 }
