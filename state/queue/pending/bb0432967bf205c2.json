@@ -1,0 +1,32 @@
+{
+  "fingerprint": "bb0432967bf205c2",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Title feels like a formality for Arsenal side yet to hit top gear",
+  "full_caption": "Title feels like a formality for Arsenal side yet to hit top gear\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#afc"
+  ],
+  "image_path": "out/bb0432967bf205c2_story.png",
+  "video_path": "out/bb0432967bf205c2_story.mp4",
+  "story": {
+    "title": "Title feels like a formality for Arsenal side yet to hit top gear",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T18:24:49+00:00",
+    "summary": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?",
+    "data": {
+      "headline": "TITLE FEELS LIKE A FORMALITY",
+      "subhead": "for Arsenal side yet to hit top gear",
+      "caption": "Title feels like a formality for Arsenal side yet to hit top gear"
+    },
+    "score": 105.0,
+    "fingerprint": "bb0432967bf205c2"
+  },
+  "queued_at": "2026-12-13T22:27:41.875501+00:00"
+}
