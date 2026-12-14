@@ -1,0 +1,35 @@
+{
+  "fingerprint": "7652307e996ead96",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+  "full_caption": "Man Utd stay in relegation zone after defeat by bottom side Palace\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc"
+  ],
+  "image_path": "out/7652307e996ead96_story.png",
+  "video_path": "out/7652307e996ead96_story.mp4",
+  "story": {
+    "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T21:37:00+00:00",
+    "summary": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
+    "data": {
+      "corroborations": [
+        "BBC Sport",
+        "Sky Sports"
+      ],
+      "headline": "MAN UTD STAY IN RELEGATION",
+      "subhead": "zone after defeat by bottom side Palace",
+      "caption": "Man Utd stay in relegation zone after defeat by bottom side Palace"
+    },
+    "score": 82.0,
+    "fingerprint": "7652307e996ead96"
+  },
+  "queued_at": "2026-12-14T03:33:31.981067+00:00"
+}
