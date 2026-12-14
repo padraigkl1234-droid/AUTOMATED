@@ -1,7 +1,7 @@
 {
   "fingerprint": "bb0432967bf205c2",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Title feels like a formality for Arsenal side yet to hit top gear",
   "full_caption": "Title feels like a formality for Arsenal side yet to hit top gear\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #afc",
   "hashtags": [
@@ -28,5 +28,5 @@
     "score": 85.0,
     "fingerprint": "bb0432967bf205c2"
   },
-  "queued_at": "2026-12-14T06:58:34.935307+00:00"
+  "queued_at": "2026-12-14T09:53:14.430615+00:00"
 }
