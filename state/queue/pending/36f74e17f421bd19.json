@@ -1,0 +1,31 @@
+{
+  "fingerprint": "36f74e17f421bd19",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "The Irishman thriving in Norway after leaving Liverpool",
+  "full_caption": "The Irishman thriving in Norway after leaving Liverpool\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #lfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#lfc"
+  ],
+  "image_path": "out/36f74e17f421bd19_story.png",
+  "video_path": "out/36f74e17f421bd19_story.mp4",
+  "story": {
+    "title": "The Irishman thriving in Norway after leaving Liverpool",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T07:51:12+00:00",
+    "summary": "Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.",
+    "data": {
+      "headline": "THE IRISHMAN THRIVING IN NORWAY",
+      "subhead": "after leaving Liverpool",
+      "caption": "The Irishman thriving in Norway after leaving Liverpool"
+    },
+    "score": 78.0,
+    "fingerprint": "36f74e17f421bd19"
+  },
+  "queued_at": "2026-12-15T09:49:59.491677+00:00"
+}
