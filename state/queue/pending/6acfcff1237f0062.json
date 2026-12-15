@@ -1,0 +1,35 @@
+{
+  "fingerprint": "6acfcff1237f0062",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Toothless Tottenham hand Hull win as Tigers move up to sixth",
+  "full_caption": "Toothless Tottenham hand Hull win as Tigers move up to sixth\n\n\ud83d\udcf0 Sky Sports\n\n#football #soccer #transfernews #thfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#thfc"
+  ],
+  "image_path": "out/6acfcff1237f0062_story.png",
+  "video_path": "out/6acfcff1237f0062_story.mp4",
+  "story": {
+    "title": "Toothless Tottenham hand Hull win as Tigers move up to sixth",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "Sky Sports",
+    "url": "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/report/559589",
+    "published_at": "2026-12-14T22:00:00+00:00",
+    "summary": "Surprise package Hull moved up to sixth in the Premier League with a 2-0 home win over toothless Tottenham, who gifted the Tigers their two goals.",
+    "data": {
+      "corroborations": [
+        "Sky Sports"
+      ],
+      "headline": "TOOTHLESS TOTTENHAM HAND HULL WIN",
+      "subhead": "as Tigers move up to sixth",
+      "caption": "Toothless Tottenham hand Hull win as Tigers move up to sixth"
+    },
+    "score": 93.0,
+    "fingerprint": "6acfcff1237f0062"
+  },
+  "queued_at": "2026-12-15T03:00:41.342099+00:00"
+}
