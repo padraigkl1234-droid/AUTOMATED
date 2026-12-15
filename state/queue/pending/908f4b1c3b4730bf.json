@@ -1,0 +1,32 @@
+{
+  "fingerprint": "908f4b1c3b4730bf",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer\u2019s wild west?",
+  "full_caption": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer\u2019s wild west?\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#inter"
+  ],
+  "image_path": "out/908f4b1c3b4730bf_story.png",
+  "video_path": "out/908f4b1c3b4730bf_story.mp4",
+  "story": {
+    "title": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer\u2019s wild west?",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/15/usl-club-folding-business-model-oakland-roots",
+    "published_at": "2026-12-15T10:00:17+00:00",
+    "summary": "The organization overseeing the US lower divisions has lost five clubs this offseason, prompting deep internal concernsTommy McCabe knows what it\u2019s like to live the life of a journeyman in American soccer. Over the course of an eight-year playing career, the 28-year-old has plied his trade for nine clubs across MLS and the lower-division leagues of the USL.McCabe will tell you that for the most pa",
+    "data": {
+      "headline": "FOLDING CLUBS, PRO-REL PLANS AND $25M EXPANSION FEES",
+      "subhead": "has USL become soccer\u2019s wild west?",
+      "caption": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer\u2019s wild west?"
+    },
+    "score": 97.0,
+    "fingerprint": "908f4b1c3b4730bf"
+  },
+  "queued_at": "2026-12-15T13:13:47.298560+00:00"
+}
