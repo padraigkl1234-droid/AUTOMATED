@@ -1,0 +1,34 @@
+{
+  "fingerprint": "131492fca7675dd3",
+  "slot_id": "night_results",
+  "template": "score_card",
+  "caption": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Balde",
+  "full_caption": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Balde\n\n\ud83d\udcf0 ESPN\n\n#football #soccer #transfernews #mufc #lfc #fcbarcelona",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mufc",
+    "#lfc",
+    "#fcbarcelona"
+  ],
+  "image_path": "out/131492fca7675dd3_story.png",
+  "video_path": "out/131492fca7675dd3_story.mp4",
+  "story": {
+    "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Balde",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+    "published_at": "2026-12-16T08:41:12+00:00",
+    "summary": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+    "data": {
+      "headline": "TRANSFER RUMORS, NEWS",
+      "subhead": "Liverpool to rival Man United for Barcelona's Balde",
+      "caption": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Balde"
+    },
+    "score": 103.0,
+    "fingerprint": "131492fca7675dd3"
+  },
+  "queued_at": "2026-12-16T09:44:06.736089+00:00"
+}
