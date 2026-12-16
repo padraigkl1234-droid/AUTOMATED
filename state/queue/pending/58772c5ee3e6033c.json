@@ -1,6 +1,6 @@
 {
   "fingerprint": "58772c5ee3e6033c",
-  "slot_id": "morning_roundup",
+  "slot_id": "evening_news",
   "template": "transfer_card",
   "caption": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
   "full_caption": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #mcfc #afc #inter",
@@ -21,18 +21,17 @@
     "source": "The Guardian",
     "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
     "published_at": "2026-12-16T17:17:47+00:00",
-    "summary": "Cushing poised to take charge after winter breakHe won WSL with Manchester City in 2016Arsenal have agreed a deal with Denver Summit that will allow Nick Cushing to become their head coach.The Englishman has a contract until 2028 with the NWSL side but it is understood Arsenal have agreed to pay the release clause, which sources have described as a \u201cvery substantial fee\u201d for the women\u2019s game, and ",
+    "summary": "Cushing poised to take charge after winter breakHe won WSL with Manchester City in 2016Arsenal Women have agreed a deal with \u00adDenver Summit that will allow Nick Cushing to become their head coach.The Englishman has a contract until 2028 with the NWSL side but it is understood that Arsenal have agreed to pay the release clause, which sources have described as a \u201cvery substantial fee\u201d for the \u00adwomen",
     "data": {
       "corroborations": [
-        "BBC Sport",
-        "Sky Sports"
+        "BBC Sport"
       ],
       "headline": "ARSENAL WOMEN AGREE DEAL",
       "subhead": "to take Nick Cushing from Denver Summit as head coach",
       "caption": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach"
     },
-    "score": 132.0,
+    "score": 104.0,
     "fingerprint": "58772c5ee3e6033c"
   },
-  "queued_at": "2026-12-16T17:41:52.796312+00:00"
+  "queued_at": "2026-12-16T23:22:05.558625+00:00"
 }
