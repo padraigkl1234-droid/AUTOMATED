@@ -1,0 +1,33 @@
+{
+  "fingerprint": "0f96a4a27f705cc2",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
+  "full_caption": "Liverpool eye Newcastle's Willock - Wednesday's gossip\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #lfc #afc #nufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#lfc",
+    "#afc",
+    "#nufc"
+  ],
+  "image_path": "out/0f96a4a27f705cc2_story.png",
+  "video_path": "out/0f96a4a27f705cc2_story.mp4",
+  "story": {
+    "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T22:28:00+00:00",
+    "summary": "Newcastle midfielder Joe Willock is on Liverpool's radar, Arsenal are told the asking price for RB Leipzig's Antonio Nusa, Spurs consider forward options, plus more.",
+    "data": {
+      "headline": "LIVERPOOL EYE NEWCASTLE'S WILLOCK",
+      "subhead": "Wednesday's gossip",
+      "caption": "Liverpool eye Newcastle's Willock - Wednesday's gossip"
+    },
+    "score": 63.0,
+    "fingerprint": "0f96a4a27f705cc2"
+  },
+  "queued_at": "2026-12-16T05:44:50.149705+00:00"
+}
