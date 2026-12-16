@@ -1,0 +1,33 @@
+{
+  "fingerprint": "f2f9997f628651be",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Man Utd target Schlotterbeck move - Thursday's gossip",
+  "full_caption": "Man Utd target Schlotterbeck move - Thursday's gossip\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transferrumours #mufc #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transferrumours",
+    "#mufc",
+    "#afc"
+  ],
+  "image_path": "out/f2f9997f628651be_story.png",
+  "video_path": "out/f2f9997f628651be_story.mp4",
+  "story": {
+    "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+    "kind": "rumour",
+    "tier": 2,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T20:49:20+00:00",
+    "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+    "data": {
+      "headline": "MAN UTD TARGET SCHLOTTERBECK MOVE",
+      "subhead": "Thursday's gossip",
+      "caption": "Man Utd target Schlotterbeck move - Thursday's gossip"
+    },
+    "score": 90.0,
+    "fingerprint": "f2f9997f628651be"
+  },
+  "queued_at": "2026-12-16T20:54:50.073853+00:00"
+}
