@@ -1,0 +1,33 @@
+{
+  "fingerprint": "6b1c4c4960d4e30d",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
+  "full_caption": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman\n\n\ud83d\udcf0 ESPN\n\n#football #soccer #transfernews #afc #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#afc",
+    "#inter"
+  ],
+  "image_path": "out/6b1c4c4960d4e30d_story.png",
+  "video_path": "out/6b1c4c4960d4e30d_story.mp4",
+  "story": {
+    "title": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
+    "published_at": "2026-12-15T23:07:09+00:00",
+    "summary": "Arsenal are keeping close tabs on U.S. international Alex Freeman. Transfer Talk has the latest.",
+    "data": {
+      "headline": "TRANSFER RUMORS, NEWS",
+      "subhead": "Arsenal join Man United in race for USMNT's Freeman",
+      "caption": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman"
+    },
+    "score": 88.0,
+    "fingerprint": "6b1c4c4960d4e30d"
+  },
+  "queued_at": "2026-12-16T07:56:26.874874+00:00"
+}
