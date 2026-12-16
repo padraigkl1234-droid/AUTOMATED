@@ -1,7 +1,7 @@
 {
   "fingerprint": "f5f326b966c22c3b",
-  "slot_id": "night_results",
-  "template": "score_card",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
   "caption": "Ekitik\u00e9\u2019s Liverpool return delayed as Iraola rules out January stopgap signing",
   "full_caption": "Ekitik\u00e9\u2019s Liverpool return delayed as Iraola rules out January stopgap signing\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #lfc",
   "hashtags": [
@@ -19,14 +19,14 @@
     "source": "The Guardian",
     "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
     "published_at": "2026-12-15T15:03:39+00:00",
-    "summary": "Forward has been out since April after rupturing tendonVan Dijk and Gravenberch to miss Bournemouth tieAndoni Iraola has said Hugo Ekitike is taking longer than expected to recover from a serious achilles injury but Liverpool will not seek short-term solutions in the January transfer market.The forward has been sidelined since rupturing an achilles tendon in April\u2019s Champions League quarter-final ",
+    "summary": "Forward has been out since April after rupturing tendonVan Dijk and Gravenberch to miss Bournemouth tieAndoni Iraola has said Hugo Ekitik\u00e9 is taking longer than expected to recover from a serious achilles injury, but Liverpool will not seek short-term solutions in the January transfer market. The forward has been sidelined since rupturing an achilles tendon in April\u2019s Champions League quarter-fina",
     "data": {
       "headline": "EKITIK\u00c9\u2019S LIVERPOOL RETURN DELAYED",
       "subhead": "as Iraola rules out January stopgap signing",
       "caption": "Ekitik\u00e9\u2019s Liverpool return delayed as Iraola rules out January stopgap signing"
     },
-    "score": 120.0,
+    "score": 98.0,
     "fingerprint": "f5f326b966c22c3b"
   },
-  "queued_at": "2026-12-15T15:57:14.105256+00:00"
+  "queued_at": "2026-12-16T02:43:55.066842+00:00"
 }
