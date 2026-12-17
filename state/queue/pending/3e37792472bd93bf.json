@@ -1,0 +1,35 @@
+{
+  "fingerprint": "3e37792472bd93bf",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Ex-England star Ince charged with assaulting police officer",
+  "full_caption": "Ex-England star Ince charged with assaulting police officer\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #mufc #lfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc",
+    "#lfc"
+  ],
+  "image_path": "out/3e37792472bd93bf_story.png",
+  "video_path": "out/3e37792472bd93bf_story.mp4",
+  "story": {
+    "title": "Ex-England star Ince charged with assaulting police officer",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T15:31:35+00:00",
+    "summary": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
+    "data": {
+      "corroborations": [
+        "The Guardian"
+      ],
+      "headline": "EX-ENGLAND STAR INCE CHARGED",
+      "subhead": "with assaulting police officer",
+      "caption": "Ex-England star Ince charged with assaulting police officer"
+    },
+    "score": 84.0,
+    "fingerprint": "3e37792472bd93bf"
+  },
+  "queued_at": "2026-12-17T17:48:35.474497+00:00"
+}
