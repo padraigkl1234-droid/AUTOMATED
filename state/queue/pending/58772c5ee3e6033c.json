@@ -1,7 +1,7 @@
 {
   "fingerprint": "58772c5ee3e6033c",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
   "full_caption": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #mcfc #afc #inter",
   "hashtags": [
@@ -33,5 +33,5 @@
     "score": 104.0,
     "fingerprint": "58772c5ee3e6033c"
   },
-  "queued_at": "2026-12-16T23:22:05.558625+00:00"
+  "queued_at": "2026-12-17T02:05:23.903538+00:00"
 }
