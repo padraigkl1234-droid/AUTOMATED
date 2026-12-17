@@ -1,0 +1,33 @@
+{
+  "fingerprint": "cbbf5dd105cae1f8",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+  "full_caption": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #afc #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#afc",
+    "#inter"
+  ],
+  "image_path": "out/cbbf5dd105cae1f8_story.png",
+  "video_path": "out/cbbf5dd105cae1f8_story.mp4",
+  "story": {
+    "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+    "published_at": "2026-12-17T20:14:44+00:00",
+    "summary": "Mikel Arteta would like to add another attackerLeipzig \u2018will keep Antonio beyond winter window\u2019Arsenal face a significant obstacle in their pursuit of the RB Leipzig winger Antonio Nusa, with the German club making it clear the Norway international will not leave during the January transfer window.Mikel Arteta would like to add another attacker to his squad as the club attempt to win back-to-back ",
+    "data": {
+      "headline": "RB LEIPZIG READY TO BLOCK",
+      "subhead": "January move by Arsenal for Antonio Nusa",
+      "caption": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa"
+    },
+    "score": 120.0,
+    "fingerprint": "cbbf5dd105cae1f8"
+  },
+  "queued_at": "2026-12-17T21:00:00.041691+00:00"
+}
