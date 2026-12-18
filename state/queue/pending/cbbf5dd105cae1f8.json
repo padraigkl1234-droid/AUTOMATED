@@ -1,7 +1,7 @@
 {
   "fingerprint": "cbbf5dd105cae1f8",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
   "full_caption": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #afc #inter",
   "hashtags": [
@@ -26,8 +26,8 @@
       "subhead": "January move by Arsenal for Antonio Nusa",
       "caption": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa"
     },
-    "score": 120.0,
+    "score": 105.0,
     "fingerprint": "cbbf5dd105cae1f8"
   },
-  "queued_at": "2026-12-17T21:00:00.041691+00:00"
+  "queued_at": "2026-12-18T01:17:14.352415+00:00"
 }
