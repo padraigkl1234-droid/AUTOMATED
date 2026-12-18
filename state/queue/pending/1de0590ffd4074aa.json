@@ -1,0 +1,31 @@
+{
+  "fingerprint": "1de0590ffd4074aa",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Why Arsenal spent \u00a3850k to make Cushing head coach",
+  "full_caption": "Why Arsenal spent \u00a3850k to make Cushing head coach\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#afc"
+  ],
+  "image_path": "out/1de0590ffd4074aa_story.png",
+  "video_path": "out/1de0590ffd4074aa_story.mp4",
+  "story": {
+    "title": "Why Arsenal spent \u00a3850k to make Cushing head coach",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T17:00:07+00:00",
+    "summary": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for \u00a3850,000.",
+    "data": {
+      "headline": "WHY ARSENAL SPENT \u00a3850K",
+      "subhead": "to make Cushing head coach",
+      "caption": "Why Arsenal spent \u00a3850k to make Cushing head coach"
+    },
+    "score": 85.0,
+    "fingerprint": "1de0590ffd4074aa"
+  },
+  "queued_at": "2026-12-18T17:32:29.885864+00:00"
+}
