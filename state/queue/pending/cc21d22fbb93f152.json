@@ -1,0 +1,32 @@
+{
+  "fingerprint": "cc21d22fbb93f152",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+  "full_caption": "Araujo opens up on Barca struggles, sleeping tablets and Reds move\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #lfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#lfc"
+  ],
+  "image_path": "out/cc21d22fbb93f152_story.png",
+  "video_path": "out/cc21d22fbb93f152_story.mp4",
+  "story": {
+    "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T09:15:33+00:00",
+    "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+    "data": {
+      "headline": "ARAUJO OPENS UP ON BARCA",
+      "subhead": "struggles, sleeping tablets and Reds move",
+      "caption": "Araujo opens up on Barca struggles, sleeping tablets and Reds move"
+    },
+    "score": 98.0,
+    "fingerprint": "cc21d22fbb93f152"
+  },
+  "queued_at": "2026-12-18T21:00:01.393188+00:00"
+}
