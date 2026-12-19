@@ -1,0 +1,31 @@
+{
+  "fingerprint": "44bc3c1f0c5079e0",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
+  "full_caption": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'\n\n\ud83d\udcf0 Sky Sports\n\n#football #soccer #transfernews",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews"
+  ],
+  "image_path": "out/44bc3c1f0c5079e0_story.png",
+  "video_path": "out/44bc3c1f0c5079e0_story.mp4",
+  "story": {
+    "title": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "Sky Sports",
+    "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+    "published_at": "2026-12-19T09:23:00+00:00",
+    "summary": "",
+    "data": {
+      "headline": "TRANSFER CENTRE LIVE! DE ZERBI",
+      "subhead": "says Richarlison 'decides everything'",
+      "caption": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'"
+    },
+    "score": 75.0,
+    "fingerprint": "44bc3c1f0c5079e0"
+  },
+  "queued_at": "2026-12-19T12:53:18.865421+00:00"
+}
