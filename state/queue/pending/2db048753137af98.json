@@ -1,0 +1,33 @@
+{
+  "fingerprint": "2db048753137af98",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+  "full_caption": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #matchday #mcfc #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#matchday",
+    "#mcfc",
+    "#afc"
+  ],
+  "image_path": "out/2db048753137af98_story.png",
+  "video_path": "out/2db048753137af98_story.mp4",
+  "story": {
+    "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+    "kind": "result",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T20:00:18+00:00",
+    "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+    "data": {
+      "headline": "HAALAND SCORES TWICE AS MAN",
+      "subhead": "City beat Hull to keep pressure on Arsenal",
+      "caption": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal"
+    },
+    "score": 107.0,
+    "fingerprint": "2db048753137af98"
+  },
+  "queued_at": "2026-12-19T20:08:40.905722+00:00"
+}
