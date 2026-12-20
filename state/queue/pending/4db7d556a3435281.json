@@ -1,0 +1,35 @@
+{
+  "fingerprint": "4db7d556a3435281",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Arsenal v Manchester United: Premier League \u2013 live",
+  "full_caption": "Arsenal v Manchester United: Premier League \u2013 live\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #mufc #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc",
+    "#afc"
+  ],
+  "image_path": "out/4db7d556a3435281_story.png",
+  "video_path": "out/4db7d556a3435281_story.mp4",
+  "story": {
+    "title": "Arsenal v Manchester United: Premier League \u2013 live",
+    "kind": "feature",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+    "published_at": "2026-12-20T16:59:58+00:00",
+    "summary": "\u26bd Premier League updates from the 4.30pm GMT kick-off\u26bd Live scores | Latest table | Follow on TikTok | Mail ScottLet\u2019s illustrate that in another way. This is surreal, bordering on psychedelic.So this will be the 44th time the leaders of the Premier League have played the side in last place. The current record is 31 wins for the leaders, eight draws, and four shocks. Wolverhampton Wanderers have b",
+    "data": {
+      "corroborations": [
+        "Sky Sports"
+      ],
+      "headline": "ARSENAL V MANCHESTER UNITED",
+      "subhead": "Premier League \u2013 live",
+      "caption": "Arsenal v Manchester United: Premier League \u2013 live"
+    },
+    "score": 91.0,
+    "fingerprint": "4db7d556a3435281"
+  },
+  "queued_at": "2026-12-20T17:03:27.152087+00:00"
+}
