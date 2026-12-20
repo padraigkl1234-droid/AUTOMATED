@@ -1,7 +1,7 @@
 {
   "fingerprint": "2db048753137af98",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
   "full_caption": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #matchday #mcfc #afc",
   "hashtags": [
@@ -26,8 +26,8 @@
       "subhead": "City beat Hull to keep pressure on Arsenal",
       "caption": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal"
     },
-    "score": 107.0,
+    "score": 92.0,
     "fingerprint": "2db048753137af98"
   },
-  "queued_at": "2026-12-19T20:08:40.905722+00:00"
+  "queued_at": "2026-12-20T00:33:20.954101+00:00"
 }
