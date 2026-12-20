@@ -1,0 +1,32 @@
+{
+  "fingerprint": "478ce0cd2d80353d",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Palace earn draw at Liverpool but drop into relegation play-off spot",
+  "full_caption": "Palace earn draw at Liverpool but drop into relegation play-off spot\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #matchday #lfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#matchday",
+    "#lfc"
+  ],
+  "image_path": "out/478ce0cd2d80353d_story.png",
+  "video_path": "out/478ce0cd2d80353d_story.mp4",
+  "story": {
+    "title": "Palace earn draw at Liverpool but drop into relegation play-off spot",
+    "kind": "result",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-20T20:05:15+00:00",
+    "summary": "Crystal Palace come from behind to earn a point in an entertaining 1-1 draw away to Liverpool, but drop into the Women's Super League relegation play-off zone.",
+    "data": {
+      "headline": "PALACE EARN DRAW AT LIVERPOOL",
+      "subhead": "but drop into relegation play-off spot",
+      "caption": "Palace earn draw at Liverpool but drop into relegation play-off spot"
+    },
+    "score": 107.0,
+    "fingerprint": "478ce0cd2d80353d"
+  },
+  "queued_at": "2026-12-20T20:30:16.985054+00:00"
+}
