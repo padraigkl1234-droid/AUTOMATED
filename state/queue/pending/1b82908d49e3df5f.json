@@ -1,0 +1,32 @@
+{
+  "fingerprint": "1b82908d49e3df5f",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Man Utd's January signings need 'mentality for a relegation battle'",
+  "full_caption": "Man Utd's January signings need 'mentality for a relegation battle'\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mufc"
+  ],
+  "image_path": "out/1b82908d49e3df5f_story.png",
+  "video_path": "out/1b82908d49e3df5f_story.mp4",
+  "story": {
+    "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-20T06:37:35+00:00",
+    "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+    "data": {
+      "headline": "MAN UTD'S JANUARY SIGNINGS NEED",
+      "subhead": "'mentality for a relegation battle'",
+      "caption": "Man Utd's January signings need 'mentality for a relegation battle'"
+    },
+    "score": 98.0,
+    "fingerprint": "1b82908d49e3df5f"
+  },
+  "queued_at": "2026-12-20T12:58:46.894514+00:00"
+}
