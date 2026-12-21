@@ -1,0 +1,32 @@
+{
+  "fingerprint": "f6267a45e734aa14",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+  "full_caption": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mufc"
+  ],
+  "image_path": "out/f6267a45e734aa14_story.png",
+  "video_path": "out/f6267a45e734aa14_story.mp4",
+  "story": {
+    "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+    "published_at": "2026-12-21T19:10:44+00:00",
+    "summary": "United saw striker as an option to ease relegation fearsWatkins: \u2018I made this step for a reason. I am very happy\u2019Ollie Watkins has ruled out a \u00adJanuary move to Manchester United, stating he is happy at the Saudi&nbsp;Pro&nbsp;League side Al-Hilal, in a blow to \u00adMauricio Pochettino as the head coach looks to strengthen his side and get the club out of trouble at the bottom of the Premier League.Uni",
+    "data": {
+      "headline": "OLLIE WATKINS DEALS FRESH BLOW",
+      "subhead": "to Manchester United as he rules out Premier League return",
+      "caption": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return"
+    },
+    "score": 105.0,
+    "fingerprint": "f6267a45e734aa14"
+  },
+  "queued_at": "2026-12-21T23:29:43.038123+00:00"
+}
