@@ -1,0 +1,32 @@
+{
+  "fingerprint": "a34990b31f7709f5",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+  "full_caption": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mufc"
+  ],
+  "image_path": "out/a34990b31f7709f5_story.png",
+  "video_path": "out/a34990b31f7709f5_story.mp4",
+  "story": {
+    "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T14:14:15+00:00",
+    "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+    "data": {
+      "headline": "STRIKER, CENTRE-BACK AND LEFT-BACK",
+      "subhead": "rock-bottom Man Utd's January transfer plan",
+      "caption": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan"
+    },
+    "score": 113.0,
+    "fingerprint": "a34990b31f7709f5"
+  },
+  "queued_at": "2026-12-21T16:28:44.251675+00:00"
+}
