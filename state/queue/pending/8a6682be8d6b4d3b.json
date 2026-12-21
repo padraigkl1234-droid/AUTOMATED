@@ -1,0 +1,31 @@
+{
+  "fingerprint": "8a6682be8d6b4d3b",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "BBC Women's Football Weekly",
+  "full_caption": "BBC Women's Football Weekly\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#afc"
+  ],
+  "image_path": "out/8a6682be8d6b4d3b_story.png",
+  "video_path": "out/8a6682be8d6b4d3b_story.mp4",
+  "story": {
+    "title": "BBC Women's Football Weekly",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T18:34:00+00:00",
+    "summary": "Why did Arsenal spend \u00a3850k to make Nick Cushing their new head coach?",
+    "data": {
+      "headline": "BBC WOMEN'S FOOTBALL WEEKLY",
+      "subhead": "",
+      "caption": "BBC Women's Football Weekly"
+    },
+    "score": 78.0,
+    "fingerprint": "8a6682be8d6b4d3b"
+  },
+  "queued_at": "2026-12-21T20:56:27.375259+00:00"
+}
