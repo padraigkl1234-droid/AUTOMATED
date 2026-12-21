@@ -1,0 +1,34 @@
+{
+  "fingerprint": "1df267cfa9d3a495",
+  "slot_id": "night_results",
+  "template": "score_card",
+  "caption": "Bayern confident of Ngumoha deal - Monday's gossip",
+  "full_caption": "Bayern confident of Ngumoha deal - Monday's gossip\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #lfc #fcbayern #juventus",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#lfc",
+    "#fcbayern",
+    "#juventus"
+  ],
+  "image_path": "out/1df267cfa9d3a495_story.png",
+  "video_path": "out/1df267cfa9d3a495_story.mp4",
+  "story": {
+    "title": "Bayern confident of Ngumoha deal - Monday's gossip",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-20T22:48:41+00:00",
+    "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
+    "data": {
+      "headline": "BAYERN CONFIDENT OF NGUMOHA DEAL",
+      "subhead": "Monday's gossip",
+      "caption": "Bayern confident of Ngumoha deal - Monday's gossip"
+    },
+    "score": 113.0,
+    "fingerprint": "1df267cfa9d3a495"
+  },
+  "queued_at": "2026-12-21T00:58:22.300693+00:00"
+}
