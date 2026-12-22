@@ -1,0 +1,32 @@
+{
+  "fingerprint": "9ec833bd63cb6ba3",
+  "slot_id": "night_results",
+  "template": "score_card",
+  "caption": "Barcelona to temporarily move out of Camp Nou again in 2027",
+  "full_caption": "Barcelona to temporarily move out of Camp Nou again in 2027\n\n\ud83d\udcf0 ESPN\n\n#football #soccer #transfernews #fcbarcelona",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#fcbarcelona"
+  ],
+  "image_path": "out/9ec833bd63cb6ba3_story.png",
+  "video_path": "out/9ec833bd63cb6ba3_story.mp4",
+  "story": {
+    "title": "Barcelona to temporarily move out of Camp Nou again in 2027",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50849048/barcelona-temporarily-move-camp-nou-2027",
+    "published_at": "2026-12-22T02:48:29+00:00",
+    "summary": "Barcelona plan to resume work on the Spotify Camp Nou at the end of this season and will play at the Estadi Ol\u00edmpic with its home ground expected to be ready in early 2028.",
+    "data": {
+      "headline": "BARCELONA TO TEMPORARILY MOVE OUT",
+      "subhead": "of Camp Nou again in 2027",
+      "caption": "Barcelona to temporarily move out of Camp Nou again in 2027"
+    },
+    "score": 110.0,
+    "fingerprint": "9ec833bd63cb6ba3"
+  },
+  "queued_at": "2026-12-22T03:06:02.601625+00:00"
+}
