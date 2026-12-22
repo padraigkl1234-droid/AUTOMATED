@@ -1,0 +1,31 @@
+{
+  "fingerprint": "c7fd7b3d678f69f3",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Every Premier League club's January transfer plans revealed",
+  "full_caption": "Every Premier League club's January transfer plans revealed\n\n\ud83d\udcf0 Sky Sports\n\n#football #soccer #transfernews",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews"
+  ],
+  "image_path": "out/c7fd7b3d678f69f3_story.png",
+  "video_path": "out/c7fd7b3d678f69f3_story.mp4",
+  "story": {
+    "title": "Every Premier League club's January transfer plans revealed",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12040/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+    "published_at": "2026-12-22T13:51:00+00:00",
+    "summary": "",
+    "data": {
+      "headline": "EVERY PREMIER LEAGUE CLUB'S JANUARY",
+      "subhead": "transfer plans revealed",
+      "caption": "Every Premier League club's January transfer plans revealed"
+    },
+    "score": 90.0,
+    "fingerprint": "c7fd7b3d678f69f3"
+  },
+  "queued_at": "2026-12-22T14:43:54.581251+00:00"
+}
