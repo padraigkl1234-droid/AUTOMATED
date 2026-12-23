@@ -1,0 +1,31 @@
+{
+  "fingerprint": "4fa2689437326ead",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Arsenal must 'minimise risk' to Saka - Arteta",
+  "full_caption": "Arsenal must 'minimise risk' to Saka - Arteta\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#afc"
+  ],
+  "image_path": "out/4fa2689437326ead_story.png",
+  "video_path": "out/4fa2689437326ead_story.mp4",
+  "story": {
+    "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T15:59:43+00:00",
+    "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
+    "data": {
+      "headline": "ARSENAL MUST 'MINIMISE RISK' TO SAKA",
+      "subhead": "Arteta",
+      "caption": "Arsenal must 'minimise risk' to Saka - Arteta"
+    },
+    "score": 78.0,
+    "fingerprint": "4fa2689437326ead"
+  },
+  "queued_at": "2026-12-23T18:51:30.656922+00:00"
+}
