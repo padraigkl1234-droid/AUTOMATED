@@ -1,0 +1,34 @@
+{
+  "fingerprint": "08f1ef5230a35d6a",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Man Utd push for January Nunez deal - Thursday's gossip",
+  "full_caption": "Man Utd push for January Nunez deal - Thursday's gossip\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #mufc #lfc #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#mufc",
+    "#lfc",
+    "#inter"
+  ],
+  "image_path": "out/08f1ef5230a35d6a_story.png",
+  "video_path": "out/08f1ef5230a35d6a_story.mp4",
+  "story": {
+    "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T21:39:20+00:00",
+    "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
+    "data": {
+      "headline": "MAN UTD PUSH FOR JANUARY NUNEZ DEAL",
+      "subhead": "Thursday's gossip",
+      "caption": "Man Utd push for January Nunez deal - Thursday's gossip"
+    },
+    "score": 120.0,
+    "fingerprint": "08f1ef5230a35d6a"
+  },
+  "queued_at": "2026-12-23T21:52:40.167816+00:00"
+}
