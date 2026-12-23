@@ -1,7 +1,7 @@
 {
   "fingerprint": "74f4918e602efff3",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Man Utd consider move for England striker Toney",
   "full_caption": "Man Utd consider move for England striker Toney\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #mufc",
   "hashtags": [
@@ -28,8 +28,8 @@
       "subhead": "for England striker Toney",
       "caption": "Man Utd consider move for England striker Toney"
     },
-    "score": 119.0,
+    "score": 104.0,
     "fingerprint": "74f4918e602efff3"
   },
-  "queued_at": "2026-12-22T21:50:58.412915+00:00"
+  "queued_at": "2026-12-23T01:59:26.917073+00:00"
 }
