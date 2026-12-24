@@ -1,7 +1,7 @@
 {
   "fingerprint": "08f1ef5230a35d6a",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Man Utd push for January Nunez deal - Thursday's gossip",
   "full_caption": "Man Utd push for January Nunez deal - Thursday's gossip\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #mufc #lfc #inter",
   "hashtags": [
@@ -27,8 +27,8 @@
       "subhead": "Thursday's gossip",
       "caption": "Man Utd push for January Nunez deal - Thursday's gossip"
     },
-    "score": 120.0,
+    "score": 105.0,
     "fingerprint": "08f1ef5230a35d6a"
   },
-  "queued_at": "2026-12-23T21:52:40.167816+00:00"
+  "queued_at": "2026-12-24T02:17:15.783698+00:00"
 }
