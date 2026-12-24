@@ -1,0 +1,32 @@
+{
+  "fingerprint": "ded507bf9a2c7d14",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "'Four years of highs and lows' - Richarlison leaves Spurs in \u00a310m deal",
+  "full_caption": "'Four years of highs and lows' - Richarlison leaves Spurs in \u00a310m deal\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #thfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#thfc"
+  ],
+  "image_path": "out/ded507bf9a2c7d14_story.png",
+  "video_path": "out/ded507bf9a2c7d14_story.mp4",
+  "story": {
+    "title": "'Four years of highs and lows' - Richarlison leaves Spurs in \u00a310m deal",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T16:25:39+00:00",
+    "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to \u00a310m on 1 January.",
+    "data": {
+      "headline": "'FOUR YEARS OF HIGHS AND LOWS'",
+      "subhead": "Richarlison leaves Spurs in \u00a310m deal",
+      "caption": "'Four years of highs and lows' - Richarlison leaves Spurs in \u00a310m deal"
+    },
+    "score": 97.0,
+    "fingerprint": "ded507bf9a2c7d14"
+  },
+  "queued_at": "2026-12-24T21:53:25.041262+00:00"
+}
