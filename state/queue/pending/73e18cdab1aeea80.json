@@ -1,0 +1,32 @@
+{
+  "fingerprint": "73e18cdab1aeea80",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+  "full_caption": "Manchester United can look to rivals Forest for a sane recruitment strategy\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #mufc #nufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc",
+    "#nufc"
+  ],
+  "image_path": "out/73e18cdab1aeea80_story.png",
+  "video_path": "out/73e18cdab1aeea80_story.mp4",
+  "story": {
+    "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+    "kind": "feature",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+    "published_at": "2026-12-24T18:00:30+00:00",
+    "summary": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old TraffordWhen it became clear that Elliot Anderson was available to sign from Newcastle for \u00a315m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised Anderson\u2019s potential, and within two years he was playing for England in a World Cup semi-",
+    "data": {
+      "headline": "MANCHESTER UNITED CAN LOOK",
+      "subhead": "to rivals Forest for a sane recruitment strategy",
+      "caption": "Manchester United can look to rivals Forest for a sane recruitment strategy"
+    },
+    "score": 85.0,
+    "fingerprint": "73e18cdab1aeea80"
+  },
+  "queued_at": "2026-12-24T18:30:39.816429+00:00"
+}
