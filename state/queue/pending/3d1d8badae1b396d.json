@@ -1,0 +1,35 @@
+{
+  "fingerprint": "3d1d8badae1b396d",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Richarlison departs Spurs to join Trabzonspor in \u00a310m deal",
+  "full_caption": "Richarlison departs Spurs to join Trabzonspor in \u00a310m deal\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #thfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#thfc"
+  ],
+  "image_path": "out/3d1d8badae1b396d_story.png",
+  "video_path": "out/3d1d8badae1b396d_story.mp4",
+  "story": {
+    "title": "Richarlison departs Spurs to join Trabzonspor in \u00a310m deal",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T13:10:57+00:00",
+    "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to \u00a310m on 1 January.",
+    "data": {
+      "corroborations": [
+        "Sky Sports"
+      ],
+      "headline": "RICHARLISON DEPARTS SPURS TO JOIN",
+      "subhead": "Trabzonspor in \u00a310m deal",
+      "caption": "Richarlison departs Spurs to join Trabzonspor in \u00a310m deal"
+    },
+    "score": 111.0,
+    "fingerprint": "3d1d8badae1b396d"
+  },
+  "queued_at": "2026-12-24T14:38:08.297223+00:00"
+}
