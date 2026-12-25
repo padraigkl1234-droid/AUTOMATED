@@ -1,0 +1,31 @@
+{
+  "fingerprint": "af7d077cc2457770",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Manchester United are in a tough spot in battle against drop \u2013 but history shows it is not over yet",
+  "full_caption": "Manchester United are in a tough spot in battle against drop \u2013 but history shows it is not over yet\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #mufc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc"
+  ],
+  "image_path": "out/af7d077cc2457770_story.png",
+  "video_path": "out/af7d077cc2457770_story.mp4",
+  "story": {
+    "title": "Manchester United are in a tough spot in battle against drop \u2013 but history shows it is not over yet",
+    "kind": "feature",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+    "published_at": "2026-12-25T17:00:00+00:00",
+    "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hopeTwenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not even every side in 20th went down, which is good news for one of the biggest football clubs in the world.Manchester United are bottom of the top flight at Chris",
+    "data": {
+      "headline": "MANCHESTER UNITED ARE",
+      "subhead": "in a tough spot in battle against drop \u2013 but history shows",
+      "caption": "Manchester United are in a tough spot in battle against drop \u2013 but history shows it is not over yet"
+    },
+    "score": 78.0,
+    "fingerprint": "af7d077cc2457770"
+  },
+  "queued_at": "2026-12-25T18:31:48.393355+00:00"
+}
