@@ -1,0 +1,32 @@
+{
+  "fingerprint": "6fb37d2f52907860",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+  "full_caption": "Ipswich pull plug on Anthony Barry move and resume search for new manager\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#inter"
+  ],
+  "image_path": "out/6fb37d2f52907860_story.png",
+  "video_path": "out/6fb37d2f52907860_story.mp4",
+  "story": {
+    "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
+    "published_at": "2026-12-24T11:51:43+00:00",
+    "summary": "Club were not convinced Tuchel\u2019s No 2 wanted the jobV\u00edtor Pereira and Carlos Corber\u00e1n back in the running Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel\u2019s assistant with the England men\u2019s team, after talks stalled.The 40-year-old was expected to be named as the replacement for Gary O\u2019Neil, who was sacked on Sunday after a 4-0 defeat at Brighton. However the club have deci",
+    "data": {
+      "headline": "IPSWICH PULL PLUG ON ANTHONY",
+      "subhead": "Barry move and resume search for new manager",
+      "caption": "Ipswich pull plug on Anthony Barry move and resume search for new manager"
+    },
+    "score": 77.0,
+    "fingerprint": "6fb37d2f52907860"
+  },
+  "queued_at": "2026-12-25T14:26:37.892001+00:00"
+}
