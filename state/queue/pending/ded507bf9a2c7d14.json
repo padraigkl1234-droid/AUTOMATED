@@ -1,7 +1,7 @@
 {
   "fingerprint": "ded507bf9a2c7d14",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "'Four years of highs and lows' - Richarlison leaves Spurs in \u00a310m deal",
   "full_caption": "'Four years of highs and lows' - Richarlison leaves Spurs in \u00a310m deal\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #thfc",
   "hashtags": [
@@ -25,8 +25,8 @@
       "subhead": "Richarlison leaves Spurs in \u00a310m deal",
       "caption": "'Four years of highs and lows' - Richarlison leaves Spurs in \u00a310m deal"
     },
-    "score": 97.0,
+    "score": 90.0,
     "fingerprint": "ded507bf9a2c7d14"
   },
-  "queued_at": "2026-12-24T21:53:25.041262+00:00"
+  "queued_at": "2026-12-25T02:13:07.085299+00:00"
 }
