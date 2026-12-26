@@ -1,0 +1,32 @@
+{
+  "fingerprint": "30ff26cccebfac32",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Ipswich show signs of life in draw with Brentford",
+  "full_caption": "Ipswich show signs of life in draw with Brentford\n\n\ud83d\udcf0 Sky Sports\n\n#football #soccer #transfernews #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#inter"
+  ],
+  "image_path": "out/30ff26cccebfac32_story.png",
+  "video_path": "out/30ff26cccebfac32_story.mp4",
+  "story": {
+    "title": "Ipswich show signs of life in draw with Brentford",
+    "kind": "transfer",
+    "tier": 2,
+    "source": "Sky Sports",
+    "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
+    "published_at": "2026-12-26T17:05:00+00:00",
+    "summary": "Ipswich showed signs of life under interim boss Sone Aluko and were unfortunate not to take maximum points in a 0-0 draw with Brentford.",
+    "data": {
+      "headline": "IPSWICH SHOW SIGNS OF LIFE",
+      "subhead": "in draw with Brentford",
+      "caption": "Ipswich show signs of life in draw with Brentford"
+    },
+    "score": 87.0,
+    "fingerprint": "30ff26cccebfac32"
+  },
+  "queued_at": "2026-12-26T20:42:07.759512+00:00"
+}
