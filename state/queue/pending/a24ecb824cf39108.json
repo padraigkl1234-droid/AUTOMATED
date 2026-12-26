@@ -1,0 +1,34 @@
+{
+  "fingerprint": "a24ecb824cf39108",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Hull City v Liverpool: Premier League \u2013\u00a0live",
+  "full_caption": "Hull City v Liverpool: Premier League \u2013\u00a0live\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #lfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#lfc"
+  ],
+  "image_path": "out/a24ecb824cf39108_story.png",
+  "video_path": "out/a24ecb824cf39108_story.mp4",
+  "story": {
+    "title": "Hull City v Liverpool: Premier League \u2013\u00a0live",
+    "kind": "feature",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+    "published_at": "2026-12-26T17:24:46+00:00",
+    "summary": "\u26bd\ufe0f Updates from the 5.30pm (GMT) Boxing Day match\u26bd\ufe0f Live scores | Premier League table | Top scorers\u201cI figured that I\u2019d get in early and say that this game has me very nervous,\u201d writes Cormac Culkeen. \u201cNot only are Hull superbly organised as a team, they have that great collective attitude of not knowing when they\u2019re beaten. I hope Liverpool have their shooting boots on.\u201dLook on the bright side: w",
+    "data": {
+      "corroborations": [
+        "Sky Sports"
+      ],
+      "headline": "HULL CITY V LIVERPOOL",
+      "subhead": "Premier League \u2013 live",
+      "caption": "Hull City v Liverpool: Premier League \u2013\u00a0live"
+    },
+    "score": 91.0,
+    "fingerprint": "a24ecb824cf39108"
+  },
+  "queued_at": "2026-12-26T17:30:58.281487+00:00"
+}
