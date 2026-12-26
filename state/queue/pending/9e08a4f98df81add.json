@@ -1,0 +1,34 @@
+{
+  "fingerprint": "9e08a4f98df81add",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+  "full_caption": "Alexander-Arnold linked with Bayern move - Saturday's gossip\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transferrumours #mufc #thfc #fcbayern",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transferrumours",
+    "#mufc",
+    "#thfc",
+    "#fcbayern"
+  ],
+  "image_path": "out/9e08a4f98df81add_story.png",
+  "video_path": "out/9e08a4f98df81add_story.mp4",
+  "story": {
+    "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+    "kind": "rumour",
+    "tier": 2,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T12:17:02+00:00",
+    "summary": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
+    "data": {
+      "headline": "ALEXANDER-ARNOLD LINKED WITH BAYERN MOVE",
+      "subhead": "Saturday's gossip",
+      "caption": "Alexander-Arnold linked with Bayern move - Saturday's gossip"
+    },
+    "score": 83.0,
+    "fingerprint": "9e08a4f98df81add"
+  },
+  "queued_at": "2026-12-26T13:54:24.772692+00:00"
+}
