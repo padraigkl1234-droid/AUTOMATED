@@ -1,7 +1,7 @@
 {
   "fingerprint": "6fb37d2f52907860",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
   "full_caption": "Ipswich pull plug on Anthony Barry move and resume search for new manager\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #inter",
   "hashtags": [
@@ -28,5 +28,5 @@
     "score": 77.0,
     "fingerprint": "6fb37d2f52907860"
   },
-  "queued_at": "2026-12-25T21:53:14.519695+00:00"
+  "queued_at": "2026-12-26T02:04:45.288000+00:00"
 }
