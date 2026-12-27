@@ -1,0 +1,34 @@
+{
+  "fingerprint": "2e00edf5820a25a9",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Crystal Palace v Arsenal: Premier League \u2013 live",
+  "full_caption": "Crystal Palace v Arsenal: Premier League \u2013 live\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#afc"
+  ],
+  "image_path": "out/2e00edf5820a25a9_story.png",
+  "video_path": "out/2e00edf5820a25a9_story.mp4",
+  "story": {
+    "title": "Crystal Palace v Arsenal: Premier League \u2013 live",
+    "kind": "feature",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+    "published_at": "2026-12-27T17:30:56+00:00",
+    "summary": "\u26bd\ufe0f Premier League updates from 7pm GMT kick-off\u26bd\ufe0f Premier League table | Top scorers | Email ScottFour-and-a-half years ago, this happened \u2026\u2026 and it was a result that proved costly for Arsenal, who ended the season two points shy of Champions League qualification. But since then, the Gunners have won seven of their next eight Premier League matches against Crystal Palace, drawing the other, to the",
+    "data": {
+      "corroborations": [
+        "Sky Sports"
+      ],
+      "headline": "CRYSTAL PALACE V ARSENAL",
+      "subhead": "Premier League \u2013 live",
+      "caption": "Crystal Palace v Arsenal: Premier League \u2013 live"
+    },
+    "score": 91.0,
+    "fingerprint": "2e00edf5820a25a9"
+  },
+  "queued_at": "2026-12-27T17:54:40.651248+00:00"
+}
