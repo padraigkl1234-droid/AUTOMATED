@@ -1,0 +1,32 @@
+{
+  "fingerprint": "7f3c58897c96b0de",
+  "slot_id": "night_results",
+  "template": "score_card",
+  "caption": "Contentious Hull equaliser earns draw with Liverpool",
+  "full_caption": "Contentious Hull equaliser earns draw with Liverpool\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #matchday #lfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#matchday",
+    "#lfc"
+  ],
+  "image_path": "out/7f3c58897c96b0de_story.png",
+  "video_path": "out/7f3c58897c96b0de_story.mp4",
+  "story": {
+    "title": "Contentious Hull equaliser earns draw with Liverpool",
+    "kind": "result",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T22:37:30+00:00",
+    "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+    "data": {
+      "headline": "CONTENTIOUS HULL EQUALISER EARNS DRAW",
+      "subhead": "with Liverpool",
+      "caption": "Contentious Hull equaliser earns draw with Liverpool"
+    },
+    "score": 100.0,
+    "fingerprint": "7f3c58897c96b0de"
+  },
+  "queued_at": "2026-12-27T01:15:21.040573+00:00"
+}
