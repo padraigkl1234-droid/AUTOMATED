@@ -1,0 +1,34 @@
+{
+  "fingerprint": "b5d8101052a91ad3",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+  "full_caption": "Liverpool & Chelsea eye Carreras - Tuesday's gossip\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #mufc #lfc #cfc #realmadrid",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc",
+    "#lfc",
+    "#cfc",
+    "#realmadrid"
+  ],
+  "image_path": "out/b5d8101052a91ad3_story.png",
+  "video_path": "out/b5d8101052a91ad3_story.mp4",
+  "story": {
+    "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-28T20:08:37+00:00",
+    "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+    "data": {
+      "headline": "LIVERPOOL & CHELSEA EYE CARRERAS",
+      "subhead": "Tuesday's gossip",
+      "caption": "Liverpool & Chelsea eye Carreras - Tuesday's gossip"
+    },
+    "score": 78.0,
+    "fingerprint": "b5d8101052a91ad3"
+  },
+  "queued_at": "2026-12-28T22:11:49.201879+00:00"
+}
