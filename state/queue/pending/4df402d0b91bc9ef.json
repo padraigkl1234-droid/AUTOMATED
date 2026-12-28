@@ -1,7 +1,7 @@
 {
   "fingerprint": "4df402d0b91bc9ef",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Inter weigh up Donnarumma move  - Monday's gossip",
   "full_caption": "Inter weigh up Donnarumma move  - Monday's gossip\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #mcfc #lfc #afc",
   "hashtags": [
@@ -27,8 +27,8 @@
       "subhead": "Monday's gossip",
       "caption": "Inter weigh up Donnarumma move  - Monday's gossip"
     },
-    "score": 120.0,
+    "score": 105.0,
     "fingerprint": "4df402d0b91bc9ef"
   },
-  "queued_at": "2026-12-27T21:19:02.098938+00:00"
+  "queued_at": "2026-12-28T01:58:17.059585+00:00"
 }
