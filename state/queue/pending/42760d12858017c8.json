@@ -1,0 +1,32 @@
+{
+  "fingerprint": "42760d12858017c8",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Chelsea open to selling Fofana - Wednesday's gossip",
+  "full_caption": "Chelsea open to selling Fofana - Wednesday's gossip\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #mufc #cfc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc",
+    "#cfc"
+  ],
+  "image_path": "out/42760d12858017c8_story.png",
+  "video_path": "out/42760d12858017c8_story.mp4",
+  "story": {
+    "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+    "kind": "feature",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T19:21:32+00:00",
+    "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+    "data": {
+      "headline": "CHELSEA OPEN TO SELLING FOFANA",
+      "subhead": "Wednesday's gossip",
+      "caption": "Chelsea open to selling Fofana - Wednesday's gossip"
+    },
+    "score": 85.0,
+    "fingerprint": "42760d12858017c8"
+  },
+  "queued_at": "2026-12-29T19:46:37.097721+00:00"
+}
