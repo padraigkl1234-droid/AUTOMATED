@@ -1,0 +1,32 @@
+{
+  "fingerprint": "c01c8e73a9bc49e8",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+  "full_caption": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#afc"
+  ],
+  "image_path": "out/c01c8e73a9bc49e8_story.png",
+  "video_path": "out/c01c8e73a9bc49e8_story.mp4",
+  "story": {
+    "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T06:53:11+00:00",
+    "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+    "data": {
+      "headline": "YOUTH, EXITS AND A LEFT-SIDE ISSUE",
+      "subhead": "Arsenal's transfer dilemmas",
+      "caption": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas"
+    },
+    "score": 98.0,
+    "fingerprint": "c01c8e73a9bc49e8"
+  },
+  "queued_at": "2026-12-29T15:32:35.963018+00:00"
+}
