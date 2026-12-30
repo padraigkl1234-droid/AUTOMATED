@@ -1,6 +1,6 @@
 {
   "fingerprint": "d216e27ee21aad37",
-  "slot_id": "morning_roundup",
+  "slot_id": "evening_news",
   "template": "transfer_card",
   "caption": "Cardiff's Moylan living the dream amid transfer talk",
   "full_caption": "Cardiff's Moylan living the dream amid transfer talk\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #inter",
@@ -25,8 +25,8 @@
       "subhead": "amid transfer talk",
       "caption": "Cardiff's Moylan living the dream amid transfer talk"
     },
-    "score": 97.0,
+    "score": 90.0,
     "fingerprint": "d216e27ee21aad37"
   },
-  "queued_at": "2026-12-30T14:49:15.461629+00:00"
+  "queued_at": "2026-12-30T22:42:01.822647+00:00"
 }
