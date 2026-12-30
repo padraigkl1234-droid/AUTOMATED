@@ -1,0 +1,35 @@
+{
+  "fingerprint": "37974be6f536ee32",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League \u2013 live",
+  "full_caption": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League \u2013 live\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #mufc #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#mufc",
+    "#afc"
+  ],
+  "image_path": "out/37974be6f536ee32_story.png",
+  "video_path": "out/37974be6f536ee32_story.mp4",
+  "story": {
+    "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League \u2013 live",
+    "kind": "feature",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+    "published_at": "2026-12-30T18:59:30+00:00",
+    "summary": "\u26bd\ufe0f Premier League match updates, from 7.30pm GMT\u26bd\ufe0f Live scores | Latest table | Top scorers | And mail BarryThomas Frank believes Crystal Palace\u2019s fighting spirit will be crucial to their chances of avoiding relegation and is delighted that some of his \u201cbig players\u201d such as Adam Wharton have raised their game in recent weeks. Continue reading...",
+    "data": {
+      "corroborations": [
+        "Sky Sports"
+      ],
+      "headline": "MANCHESTER UNITED V SUNDERLAND, FULHAM",
+      "subhead": "v Arsenal, and more: Premier League \u2013 live",
+      "caption": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League \u2013 live"
+    },
+    "score": 91.0,
+    "fingerprint": "37974be6f536ee32"
+  },
+  "queued_at": "2026-12-30T19:15:00.129608+00:00"
+}
