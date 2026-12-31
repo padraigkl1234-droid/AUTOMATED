@@ -1,0 +1,32 @@
+{
+  "fingerprint": "19d3b1ac6292ce32",
+  "slot_id": "night_results",
+  "template": "score_card",
+  "caption": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+  "full_caption": "'He's a player I love' - Arteta rules out Lewis-Skelly move\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#afc"
+  ],
+  "image_path": "out/19d3b1ac6292ce32_story.png",
+  "video_path": "out/19d3b1ac6292ce32_story.mp4",
+  "story": {
+    "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T23:45:38+00:00",
+    "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+    "data": {
+      "headline": "'HE'S A PLAYER I LOVE'",
+      "subhead": "Arteta rules out Lewis-Skelly move",
+      "caption": "'He's a player I love' - Arteta rules out Lewis-Skelly move"
+    },
+    "score": 113.0,
+    "fingerprint": "19d3b1ac6292ce32"
+  },
+  "queued_at": "2026-12-31T02:15:45.995766+00:00"
+}
