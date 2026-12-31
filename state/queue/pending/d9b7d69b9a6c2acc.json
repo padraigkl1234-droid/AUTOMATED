@@ -1,0 +1,36 @@
+{
+  "fingerprint": "d9b7d69b9a6c2acc",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Arsenal's Dowman signs first professional contract",
+  "full_caption": "Arsenal's Dowman signs first professional contract\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #afc",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#afc"
+  ],
+  "image_path": "out/d9b7d69b9a6c2acc_story.png",
+  "video_path": "out/d9b7d69b9a6c2acc_story.mp4",
+  "story": {
+    "title": "Arsenal's Dowman signs first professional contract",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T12:01:21+00:00",
+    "summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+    "data": {
+      "corroborations": [
+        "The Guardian",
+        "Sky Sports"
+      ],
+      "headline": "ARSENAL'S DOWMAN SIGNS FIRST PROFESSIONAL",
+      "subhead": "contract",
+      "caption": "Arsenal's Dowman signs first professional contract"
+    },
+    "score": 125.0,
+    "fingerprint": "d9b7d69b9a6c2acc"
+  },
+  "queued_at": "2026-12-31T14:59:40.374705+00:00"
+}
