@@ -1,0 +1,32 @@
+{
+  "fingerprint": "334c6990cdd09b14",
+  "slot_id": "midday_talking_point",
+  "template": "quote_card",
+  "caption": "The men's footballers who could be on the move in January",
+  "full_caption": "The men's footballers who could be on the move in January\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transferrumours #inter",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transferrumours",
+    "#inter"
+  ],
+  "image_path": "out/334c6990cdd09b14_story.png",
+  "video_path": "out/334c6990cdd09b14_story.mp4",
+  "story": {
+    "title": "The men's footballers who could be on the move in January",
+    "kind": "rumour",
+    "tier": 2,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T19:07:30+00:00",
+    "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+    "data": {
+      "headline": "THE MEN'S FOOTBALLERS WHO COULD",
+      "subhead": "be on the move in January",
+      "caption": "The men's footballers who could be on the move in January"
+    },
+    "score": 82.0,
+    "fingerprint": "334c6990cdd09b14"
+  },
+  "queued_at": "2026-12-31T19:40:41.090309+00:00"
+}
