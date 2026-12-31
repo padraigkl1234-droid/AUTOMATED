@@ -1,0 +1,32 @@
+{
+  "fingerprint": "910ef143abc3171f",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Everton bid \u00a329m to trigger Roberto Fern\u00e1ndez\u2019s buyout clause at Espanyol",
+  "full_caption": "Everton bid \u00a329m to trigger Roberto Fern\u00e1ndez\u2019s buyout clause at Espanyol\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #fcbarcelona",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews",
+    "#fcbarcelona"
+  ],
+  "image_path": "out/910ef143abc3171f_story.png",
+  "video_path": "out/910ef143abc3171f_story.mp4",
+  "story": {
+    "title": "Everton bid \u00a329m to trigger Roberto Fern\u00e1ndez\u2019s buyout clause at Espanyol",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+    "published_at": "2026-12-31T21:00:19+00:00",
+    "summary": "Blues given permission to talk to Spain strikerEverton hope to have new owners for 2027-28 seasonEverton have been given permission to speak to Espanyol\u2019s Roberto Fern\u00e1ndez after triggering the striker\u2019s buyout clause. The 24-year-old has a release sum of \u20ac35m (\u00a329m) which is applicable only to Barcelona and English clubs.However, the clause increases by \u20ac10m (\u00a38m) on 15 January and the Merseyside",
+    "data": {
+      "headline": "EVERTON BID \u00a329M TO TRIGGER",
+      "subhead": "Roberto Fern\u00e1ndez\u2019s buyout clause at Espanyol",
+      "caption": "Everton bid \u00a329m to trigger Roberto Fern\u00e1ndez\u2019s buyout clause at Espanyol"
+    },
+    "score": 113.0,
+    "fingerprint": "910ef143abc3171f"
+  },
+  "queued_at": "2026-12-31T22:32:31.304615+00:00"
+}
