@@ -1,7 +1,7 @@
 {
   "fingerprint": "910ef143abc3171f",
-  "slot_id": "evening_news",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Everton bid \u00a329m to trigger Roberto Fern\u00e1ndez\u2019s buyout clause at Espanyol",
   "full_caption": "Everton bid \u00a329m to trigger Roberto Fern\u00e1ndez\u2019s buyout clause at Espanyol\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews #fcbarcelona",
   "hashtags": [
@@ -25,8 +25,8 @@
       "subhead": "Roberto Fern\u00e1ndez\u2019s buyout clause at Espanyol",
       "caption": "Everton bid \u00a329m to trigger Roberto Fern\u00e1ndez\u2019s buyout clause at Espanyol"
     },
-    "score": 113.0,
+    "score": 105.0,
     "fingerprint": "910ef143abc3171f"
   },
-  "queued_at": "2026-12-31T22:32:31.304615+00:00"
+  "queued_at": "2027-01-01T02:30:37.897591+00:00"
 }
