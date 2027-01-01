@@ -3,13 +3,12 @@
   "slot_id": "midday_talking_point",
   "template": "quote_card",
   "caption": "Premier League team news: predicted lineups for the weekend action",
-  "full_caption": "Premier League team news: predicted lineups for the weekend action\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #mcfc #afc #cfc",
+  "full_caption": "Premier League team news: predicted lineups for the weekend action\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #mufc #afc",
   "hashtags": [
     "#football",
     "#soccer",
-    "#mcfc",
-    "#afc",
-    "#cfc"
+    "#mufc",
+    "#afc"
   ],
   "image_path": "out/7971fa7c5f7d9ea2_story.png",
   "video_path": "out/7971fa7c5f7d9ea2_story.mp4",
@@ -18,16 +17,16 @@
     "kind": "feature",
     "tier": 1,
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-team-news-predicted-lineups-for-weekend-action",
-    "published_at": "2026-12-11T17:59:13+00:00",
-    "summary": "Arsenal try to end winless run at home to Bournemouth on Sunday after Manchester City host Chelsea on SaturdaySaturday 3pm Venue Craven Cottage Continue reading...",
+    "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+    "published_at": "2027-01-01T17:06:44+00:00",
+    "summary": "It\u2019s top versus bottom as Arsenal host Ipswich while Manchester United bid for a third straight win at BrightonSaturday 12.30pm TNT Sports 1 Venue Amex Stadium Continue reading...",
     "data": {
       "headline": "PREMIER LEAGUE TEAM NEWS",
       "subhead": "predicted lineups for the weekend action",
       "caption": "Premier League team news: predicted lineups for the weekend action"
     },
-    "score": 63.0,
+    "score": 78.0,
     "fingerprint": "7971fa7c5f7d9ea2"
   },
-  "queued_at": "2026-12-12T05:32:26.260113+00:00"
+  "queued_at": "2027-01-01T19:38:03.414179+00:00"
 }
