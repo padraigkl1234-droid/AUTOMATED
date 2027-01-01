@@ -1,0 +1,31 @@
+{
+  "fingerprint": "573112d459753c36",
+  "slot_id": "evening_news",
+  "template": "transfer_card",
+  "caption": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+  "full_caption": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push\n\n\ud83d\udcf0 The Guardian\n\n#football #soccer #transfernews",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews"
+  ],
+  "image_path": "out/573112d459753c36_story.png",
+  "video_path": "out/573112d459753c36_story.mp4",
+  "story": {
+    "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+    "published_at": "2027-01-01T22:03:05+00:00",
+    "summary": "Leeds\u2019s push for European football continued at pace with another statement victory, as they began the new year with a comfortable win over an Everton side whose winless run in the league has now stretched to nine matches.Daniel Farke\u2019s side enjoyed a transformative 2026, and 2027 could be even better on this evidence. This time 12 months ago, they were embroiled in a relegation battle before pull",
+    "data": {
+      "headline": "CALVERT-LEWIN HAUNTS EVERTON TO MOVE",
+      "subhead": "Leeds up to fourth and boost European push",
+      "caption": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push"
+    },
+    "score": 100.0,
+    "fingerprint": "573112d459753c36"
+  },
+  "queued_at": "2027-01-01T22:38:11.708523+00:00"
+}
