@@ -1,7 +1,7 @@
 {
   "fingerprint": "e3105a480b23cf94",
-  "slot_id": "morning_roundup",
-  "template": "transfer_card",
+  "slot_id": "night_results",
+  "template": "score_card",
   "caption": "Now not the time for Shaw and Maguire contract talks - Pochettino",
   "full_caption": "Now not the time for Shaw and Maguire contract talks - Pochettino\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews #mufc",
   "hashtags": [
@@ -18,15 +18,15 @@
     "tier": 1,
     "source": "BBC Sport",
     "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-01T14:09:28+00:00",
+    "published_at": "2027-01-01T15:44:39+00:00",
     "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
     "data": {
       "headline": "NOW NOT THE TIME",
       "subhead": "for Shaw and Maguire contract talks - Pochettino",
       "caption": "Now not the time for Shaw and Maguire contract talks - Pochettino"
     },
-    "score": 113.0,
+    "score": 98.0,
     "fingerprint": "e3105a480b23cf94"
   },
-  "queued_at": "2027-01-01T15:30:01.059490+00:00"
+  "queued_at": "2027-01-02T02:28:22.520815+00:00"
 }
