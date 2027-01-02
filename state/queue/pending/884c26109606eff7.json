@@ -1,0 +1,31 @@
+{
+  "fingerprint": "884c26109606eff7",
+  "slot_id": "morning_roundup",
+  "template": "transfer_card",
+  "caption": "Ipswich reject Forest's bid for defender Davis",
+  "full_caption": "Ipswich reject Forest's bid for defender Davis\n\n\ud83d\udcf0 BBC Sport\n\n#football #soccer #transfernews",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#transfernews"
+  ],
+  "image_path": "out/884c26109606eff7_story.png",
+  "video_path": "out/884c26109606eff7_story.mp4",
+  "story": {
+    "title": "Ipswich reject Forest's bid for defender Davis",
+    "kind": "transfer",
+    "tier": 1,
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-02T11:11:40+00:00",
+    "summary": "Ipswich Town reject Nottingham Forest's bid of more than \u00a320m for defender Leif Davis.",
+    "data": {
+      "headline": "IPSWICH REJECT FOREST'S BID",
+      "subhead": "for defender Davis",
+      "caption": "Ipswich reject Forest's bid for defender Davis"
+    },
+    "score": 93.0,
+    "fingerprint": "884c26109606eff7"
+  },
+  "queued_at": "2027-01-02T14:11:33.942530+00:00"
+}
